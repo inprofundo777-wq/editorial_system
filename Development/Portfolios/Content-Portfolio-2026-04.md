@@ -10,7 +10,7 @@
 | **Владелец Portfolio** | Strategy Editor / Strategist |
 | **Ближний горизонт** | ориентировочно январь — начало февраля 2027; даты не закрыты |
 | **Дальний горизонт** | без обязательного срока реализации |
-| **Последнее обновление** | 01.12.2026 |
+| **Последнее обновление** | 02.12.2026 |
 
 > Документ является рабочим предложением Strategist. Он не меняет действующий публикационный маршрут, не активирует VIA и не становится Closed Portfolio до решения Owner.
 
@@ -20,10 +20,13 @@
 |---:|---|---|---|
 | + | Role recovery и evidence baseline | Strategist | Граница роли и доступные канонические входы установлены |
 | + | Coverage reconstruction | Strategist | Portfolio 2026-02 и 2026-03 сопоставлены с актуальными VIA |
-| + | Targeted consultations | Theology / Research; Reader; Coach | Ограниченные findings получены и интегрированы |
-| + | Strategy Draft | Strategist | Предложена архитектура, кандидаты и пакетная готовность |
-| ± | Owner Review | Owner | Требуется решение о составе, порядке и consultation gates |
-| 0 | Strategy Close | Strategist | Закрытый Portfolio после решения Owner |
+| + | Targeted consultations | Theology / Research; Reader; Coach | Предварительные ограниченные findings получены и интегрированы; независимые Reviews не заменены |
+| + | Strategy Draft | Strategist | Предложены Near и Far horizons, кандидаты и пакетная готовность |
+| 0 | Reader Portfolio Review | Reader | Независимая оценка Near и Far horizons |
+| 0 | SEO Portfolio Review | SEO | Search intent, Entry Pages, каннибализация и потенциал направлений |
+| 0 | Strategy Integration | Strategist | Интеграция двух независимых Reviews без автоматического изменения очереди |
+| ± | Owner Review | Owner | Подтверждение маршрута Reviews и последующее решение по интегрированному Portfolio |
+| 0 | Strategy Close | Strategist | Закрытый Portfolio после Reviews, интеграции и решения Owner |
 | 0 | Portfolio Handoff | Owner → Coach | Отдельная активация будущей production wave |
 
 ---
@@ -34,7 +37,22 @@ Portfolio определяет следующий содержательный �
 
 Portfolio не создаёт VIA или Draft, не активирует Research Lab и Editors, не меняет порядок действующих VIA и не подтверждает публикацию без verified Coach handoff. Far Horizon не становится автоматическим backlog.
 
-## 1.1. Provenance роли
+## 1.1. Рабочий маршрут
+
+```text
+Strategy Draft
+→ Reader Portfolio Review
+→ SEO Portfolio Review
+→ Strategy Integration
+→ Owner confirmation
+→ Strategy Close
+→ Closed Content Portfolio
+→ Owner → Coach
+```
+
+Предварительные консультации из раздела 9 помогли сформировать Draft, но не считаются независимыми Portfolio Reviews. Reader и SEO получают одну каноническую ссылку, сохраняют оба горизонта и не составляют собственную альтернативную очередь.
+
+## 1.2. Provenance роли
 
 В репозитории не обнаружен отдельный действующий нормативный package постоянной роли `Strategy Editor`. Authority восстановлена по честному fallback-маршруту:
 
@@ -241,11 +259,14 @@ Telegram и Facebook подтверждают: положительные и р�
 
 ---
 
-# 7. Reserve и Far Development Horizon
+# 7. Near Reserve и Far Development Horizon
 
-Reserve не является обязательной второй очередью. Research territories не становятся обещанными статьями.
+Два слоя намеренно разделены:
 
-## Publication Reserve
+- **Near Reserve** хранит достаточно зрелые публикационные кандидаты, которые могут конкурировать за место в ближайшей или следующей очереди;
+- **Far Development Horizon** сохраняет тематические территории, исследования, серии, книги и форматы, которым нужно созревание. Он не получает дат, не является скрытым backlog и не превращается автоматически в Reserve.
+
+## 7.1. Near Publication Reserve
 
 ### Щедрость властью
 
@@ -261,7 +282,16 @@ Reserve не является обязательной второй очеред
 
 **Status:** `RESERVE`. Риск: конфессиональный язык и повторение `Когда праздник закончился, а Христос остался`.
 
-## Research-gated Development Horizon
+## 7.2. Far thematic territories
+
+| Territory | Центральный вопрос | Потенциальная функция | Почему не Near сейчас |
+|---|---|---|---|
+| **Щедрость властью, вниманием и возможностью** | Чем ещё, кроме денег, человек способен делиться из того, чем распоряжается? | Зрелое влияние, передача голоса и возможностей, признание вклада другого | Сначала нужен самостоятельный материал о доверии и материальных ресурсах; затем выбрать один социальный контекст |
+| **Зрелость, которая освобождает другого** | Как влияние помогает человеку взрослеть, а не зависеть от лидера или наставника? | Развитие сопровождения, лидерства без контроля и передачи ответственности | Требуется граница с VIA-2026-024 и конкретный relational context |
+| **Плод и жизнь с уже полученной благодатью** | Что делать не только с нехваткой, но и с тем, что Бог уже дал? | Благодарность, плод, мир, радость служения, завершение и наследие | Территория шире одной статьи; нужно обнаружить самостоятельные человеческие вопросы |
+| **Воплощение в обычной человеческой жизни** | Как телесность, зависимость, труд, отдых и ограничения входят в ученичество? | Дальнейшее развитие сильнейшей оси Portfolio 2026-03 | Ближний материал должен сначала проверить один узкий вход — человеческие пределы |
+
+## 7.3. Research directions
 
 | Territory | Development value | Gate | Classification |
 |---|---|---|---|
@@ -272,7 +302,28 @@ Reserve не является обязательной второй очеред
 | **Матфей 1–2 и Лука 1–2** | Bounded biblical pilot после сезона | Отдельный Owner research gate | `OWNER-GATED RESEARCH PILOT CANDIDATE` |
 | **Рождество, дом и перемещение** | Потенциально сильная пастырская территория | Lived voice / ethical gate | `DEFER / EVIDENCE REQUIRED` |
 
-## Не переносить автоматически
+## 7.4. Possible series, books and formats
+
+| Form | Возможное развитие | Boundary |
+|---|---|---|
+| **Research-shaped series: «Что продолжает делать Христос?»** | Отдельные публичные выходы из IP-001 после завершения исследовательских стадий | Исследование не обязано превращаться в серию; публикационная форма определяется только после research synthesis и Owner gate |
+| **Book axis: «Тот, Кто остаётся»** | Связь между вниманием ко Христу, Его продолжающимся действием и зрелостью ученика | Portfolio не меняет архитектуру книги и не извлекает главы до готовности IP-001 |
+| **Series field: «Щедрость как распоряжение полученным»** | Деньги и ресурсы; время и внимание; таланты; признание; власть и возможность | Не создавать заранее пять статей. Каждая ветвь должна доказать самостоятельный human question |
+| **External evidence briefs** | Выгорание служителей; дистанцирование и уход из церкви; исследования других организаций | Brief не равен статье. Сначала evidence landscape, затем решение о пастырской или публичной форме |
+| **Biblical Research Lab outputs** | Избрание / неизбрание; Матфей 1–2 и Лука 1–2; ковчег, храм и святыня как гарантия поддержки | Никакого обещанного longform до определения корпуса, метода и богословских границ |
+| **Supporting references / explainers** | Календарные различия; краткие историко-богословские пояснения рядом с основным материалом | Не расширять reference до отдельной статьи без собственной corpus function и отдельного VIA |
+
+## 7.5. Development logic
+
+Far Horizon должен отвечать не «что мы обязаны написать», а:
+
+- какие содержательные территории способны обогатить проект;
+- какой следующий вопрос может возникнуть из опубликованного корпуса;
+- где публикации зависят от исследования, книги или нового формата;
+- что следует наблюдать, не активируя production;
+- какие семена второго и третьего поколения уже имеют ДНК опубликованных материалов, но требуют другого эмоционального тона или человеческого входа.
+
+## 7.6. Не переносить автоматически
 
 - **Молитва без ответа** — узнаваемость высокая, но кризисный кластер уже плотен.
 - **Рождество под властью империи** и **Бегство в Египет** — не активировать без самостоятельного вопроса, research scope и ethical frame.
@@ -295,6 +346,8 @@ Reference не входит в Publication Queue и не задерживает 
 ---
 
 # 9. Targeted consultation results
+
+Эти findings принадлежат стадии Strategy Draft. Они помогли сузить кандидатов и определить gates, но не заменяют независимые Portfolio Reviews: вопросы задавались Strategist и не охватывали весь Portfolio как единое целое.
 
 ## 9.1. Theology / Research
 
@@ -320,7 +373,55 @@ Reference не входит в Publication Queue и не задерживает 
 
 ---
 
-# 10. Предварительная пакетная готовность
+# 10. Independent Portfolio Reviews
+
+## 10.1. Reader Portfolio Review — `0`
+
+**Scope:** Near Publication Horizon и Far Development Horizon как два разных слоя одного Portfolio.
+
+**Contract:** `0–5 material portfolio findings`.
+
+Проверить:
+
+- узнаваемость человеческих ситуаций и обещаний четырёх Near-кандидатов;
+- разнообразие состояний, тонов и reader positions;
+- связность цикла без ощущения четырёх вариаций одной идеи;
+- риск внутреннего богословского языка и тематической монотонности;
+- читательскую ценность Far territories без требования превратить их в публикационную очередь;
+- конфессиональную и пастырскую чувствительность календарного reference и research territories.
+
+Reader не составляет альтернативную очередь и не повышает Far idea до Near candidate. Findings записываются в этот раздел append-only при отдельной активации Owner.
+
+## 10.2. SEO Portfolio Review — `0`
+
+**Scope:** самостоятельность поисковых входов Near-кандидатов и discoverability potential Far Horizon без проведения полного keyword research.
+
+**Contract:** `0–5 material portfolio findings`.
+
+Проверить:
+
+- естественный язык primary search question для каждого Near-кандидата;
+- самостоятельность intent и риск каннибализации с опубликованными и текущими VIA;
+- Entry Page potential, внутреннюю перелинковку и сезонные ограничения;
+- не требует ли название `Воплощённая жизнь после праздника` search-facing уточнения внутри отдельных материалов;
+- какие Far territories имеют самостоятельный search or reference potential, а какие должны оставаться research- или book-led;
+- календарную тему только как semantic / reference opportunity, не как заранее принятую статью.
+
+SEO не выбирает темы исключительно по спросу, не формирует альтернативную очередь и не превращает Far Horizon в backlog. Findings записываются в этот раздел append-only после Reader Review.
+
+## 10.3. Strategy Integration — `0`
+
+После двух Reviews Strategist:
+
+- сохраняет независимые findings;
+- различает material evidence и необязательные улучшения;
+- уточняет Near order, readiness и gates только при достаточном основании;
+- обновляет Far classifications без активации исследований или production;
+- возвращает Owner интегрированный Draft и открытые решения.
+
+---
+
+# 11. Предварительная пакетная готовность
 
 Пакетирование является способом оркестрации. Каждый материал сохраняет отдельный VIA и Process Map.
 
@@ -347,7 +448,7 @@ Reference не входит в Publication Queue и не задерживает 
 
 ---
 
-# 11. Предварительная рекомендация Strategist
+# 12. Предварительная рекомендация Strategist
 
 ## Proposed Near order
 
@@ -362,19 +463,26 @@ Reference не входит в Publication Queue и не задерживает 
 
 ---
 
-# 12. Owner Decisions Required
+# 13. Owner Decisions Required
 
-1. Подтвердить или отклонить архитектуру **«Воплощённая жизнь после праздника»**.
+## Decision required now
+
+1. Подтвердить возвращение к маршруту `Reader Portfolio Review → SEO Portfolio Review → Strategy Integration`.
+2. Передать эту каноническую ссылку Reader, не активируя production.
+
+## Decisions deferred until Strategy Integration
+
+1. Принять или скорректировать архитектуру **«Воплощённая жизнь после праздника»**.
 2. Подтвердить первые три позиции как ядро Near Horizon либо изменить состав.
 3. Решить, остаётся ли `От ведомого к способному быть рядом` четвёртым Near item или возвращается в Reserve.
 4. Для щедрости подтвердить первый primary angle: деньги и материальные ресурсы внутри страха нехватки. Время, таланты, внимание и власть не включать автоматически.
 5. Подтвердить `SUPPORTING REFERENCE ONLY` для календарного вопроса.
 6. Отдельно решить, нужен ли Research Lab gate для bounded pilot Матфея 1–2 / Луки 1–2 после сезона.
-7. После утверждения состава отдельно разрешить handoff `Owner → Coach`; настоящий Draft такого разрешения не даёт.
+7. После Strategy Close отдельно разрешить handoff `Owner → Coach`; настоящий Draft такого разрешения не даёт.
 
 ---
 
-# 13. Open Questions
+# 14. Open Questions
 
 - Какой verified publication status имеют VIA-2026-023 и VIA-2026-026 после синхронизации Coach handoff, GitHub и Notion?
 - Какие даты публикации получат VIA-2026-027–029 и какое реальное окно останется для первого нового материала?
@@ -384,15 +492,17 @@ Reference не входит в Publication Queue и не задерживает 
 
 ---
 
-# 14. Handoff
+# 15. Handoff
 
-**Recommendation:** `READY FOR OWNER REVIEW`
+**Recommendation:** `STRATEGY DRAFT COMPLETE — READY FOR INDEPENDENT REVIEWS`
 
 **Ownership returned to:** Owner.
 
-**Owner reviews:** состав, порядок, календарный reference и разрешение targeted gates.
+**Owner decision now:** подтвердить маршрут `Reader → SEO → Strategy Integration` и передать эту каноническую ссылку Reader.
 
-**Next authorized handoff after approval:** `Owner → Coach`; каждый материал получает отдельный VIA.
+**Next authorized handoff:** `Owner → Reader Portfolio Review`. После Reader: `Owner → SEO Portfolio Review`; затем `Owner → Strategist / Strategy Integration`.
+
+**Production handoff:** только после Reviews, Strategy Integration, Owner confirmation и Strategy Close: `Owner → Coach`; каждый материал получает отдельный VIA.
 
 **Stop boundary:** VIA не создаются; Editors и Research Lab не активируются; текущий публикационный маршрут не изменяется.
 
