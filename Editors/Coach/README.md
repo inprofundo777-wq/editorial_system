@@ -46,6 +46,8 @@ Permanent architecture и authority-changing decisions остаются у Owner
 
 # 3. Место в системе
 
+Перед маршрутизацией профильной работы Coach использует [общую карту ролей и capabilities](../README.md). Локальное название задачи или ветки не создаёт нового Editor; при отсутствии канонического адресата Coach возвращает `BLOCKED`, а не придумывает роль.
+
 ```text
 Owner
   │
