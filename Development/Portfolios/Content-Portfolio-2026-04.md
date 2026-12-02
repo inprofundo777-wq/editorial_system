@@ -24,7 +24,7 @@
 | + | Strategy Draft | Strategist | Предложены Near и Far horizons, кандидаты и пакетная готовность |
 | + | Reader Portfolio Review | Reader | Независимая оценка Near и Far horizons |
 | + | SEO Portfolio Review | SEO | Search intent, Entry Pages, каннибализация и потенциал направлений проверены; findings переданы Strategist |
-| + | Strategy Integration | Strategist | Reader и SEO findings интегрированы; Near сокращён до трёх позиций, материал 04 переведён в Reserve |
+| + | Strategy Integration | Strategist | Reader и SEO findings интегрированы; Near сокращён до трёх позиций; material 02 Theology blocker закрыт; материал 04 переведён в Reserve |
 | ± | Owner Review | Owner | Решение по интегрированной Near Queue, Reserve, Far Horizon и условиям Strategy Close |
 | 0 | Strategy Close | Strategist | Закрытый Portfolio после Reviews, интеграции и решения Owner |
 | 0 | Portfolio Handoff | Owner → Coach | Отдельная активация будущей production wave |
@@ -125,7 +125,7 @@ Telegram и Facebook подтверждают: положительные и р�
 | Направление | Положение | Решение сейчас |
 |---|---|---|
 | **Новое начало без отрицания прошлого** | Резерв 2026-03; сезонно релевантно | Near candidate через родословие Матфея |
-| **Воплощение, тело и пределы** | Сильнейший post-season asset 2026-03 | Near candidate с Theology gate |
+| **Воплощение, тело и пределы** | Сильнейший post-season asset 2026-03 | Near Queue; bounded Theology gate материала 02 закрыт, formation boundaries обязательны |
 | **Щедрость, доверие и страх нехватки** | Owner-confirmed interest; Far 2026-02 | Near candidate, первый материал сузить до ресурсов и доверия |
 | **Щедрость властью и признанием** | Самостоятельная зрелая ветвь | Reserve; не сливать с денежной щедростью |
 | **От ведомого к способному сопровождать** | Far Horizon; зрелость и влияние | Near Reserve после Reader / SEO: требуется новая reader position и самостоятельный intent относительно VIA-2026-024 |
@@ -209,11 +209,11 @@ Telegram и Facebook подтверждают: положительные и р�
 
 **Boundaries / risks:** Не расширять primary position одновременно до переутомления, хронической болезни, инвалидности и травмы; различить сотворённую ограниченность, последствия падения и разрушительное истощение; не романтизировать беспомощность и не подменять медицинскую помощь духовным советом; христологический центр не сводить к self-acceptance narrative.
 
-**Required check:** bounded Theology Review по Ин. 1:14; Флп. 2:6–8; Евр. 2:14–18; 4:15 и евангельским сценам. Болезнь, инвалидность и травма не используются как автоматические иллюстрации; при material включении требуется lived-experience consultation.
+**Completed check:** bounded Theology finding — `PASS WITH BOUNDED FORMATION REQUIREMENTS / MATERIAL THEOLOGY BLOCKER RESOLVED`. Основание: Ин. 1:14; Флп. 2:6–8; Евр. 2:14–18; 4:15–16. Болезнь, инвалидность и травма не используются как автоматические иллюстрации; при material включении потребуется отдельная lived-experience consultation.
 
 **Strategic priority:** HIGH.
 
-**Integrated readiness:** `NEEDS TARGETED CONSULTATION` — один bounded Theology finding до Coach formation.
+**Integrated readiness:** `READY FOR COACH FORMATION` после Owner confirmation. Bounded Theology blocker resolved; finding и Required formation boundary обязательны для будущего Coach brief и VIA.
 
 ---
 
@@ -769,8 +769,8 @@ Reader и SEO не потребовали пересобрать общую ар
 1. **Материал 01 сохранён как NEXT-кандидат и сильная открывающая позиция.**  
    Human intent — новое начало без стирания прошлого; Мф. 1 остаётся biblical foundation, а не главным справочным запросом.
 
-2. **Материал 02 сужен до одной lived situation.**  
-   Рабочий human-facing центр: нужда в помощи, переживаемая как духовная слабость. Общая антропология пределов, болезнь, инвалидность и травма не включаются автоматически. Воплощение остаётся богословским основанием; VIA-2026-027 — обязательный comparator.
+2. **Материал 02 сужен до одной lived situation; bounded Theology blocker закрыт.**  
+   Рабочий human-facing центр: нужда в помощи, переживаемая как духовная слабость. Theology finding подтвердил жизнеспособность тезиса: нужда в уместной помощи сама по себе не свидетельствует о духовной несостоятельности. Общая антропология пределов, болезнь, инвалидность и травма не включаются автоматически. Воплощение остаётся спасительным действием Сына, а не примером «принятия ограничений»; VIA-2026-027 — обязательный comparator.
 
 3. **Материал 03 получил одну primary reader position.**  
    Центр — человек, у которого есть необходимое и возможность делиться, но безопасность связана с удержанием запаса. Реальная нехватка и ответственность за зависимых сохранены как pastoral boundary, а не параллельный intent.
@@ -791,7 +791,7 @@ Reader и SEO не потребовали пересобрать общую ар
 
 - действующий маршрут VIA-2026-027–029;
 - необходимость отдельных VIA для будущих материалов;
-- Research / Theology / lived-experience gates;
+- оставшиеся research gates и обязательные formation boundaries;
 - отсутствие автоматической активации Research Lab;
 - разделение Near Reserve и Far Development Horizon;
 - принцип, что blocker одного материала не задерживает весь Portfolio.
@@ -799,7 +799,7 @@ Reader и SEO не потребовали пересобрать общую ар
 ### Integrated Near recommendation
 
 1. **Бог не начинает с чистого листа** — `READY FOR COACH FORMATION` после Owner confirmation;
-2. **Когда нужда в помощи кажется духовной слабостью** — `NEEDS TARGETED CONSULTATION`;
+2. **Когда нужда в помощи кажется духовной слабостью** — `READY FOR COACH FORMATION` после Owner confirmation; bounded Theology blocker resolved;
 3. **Можно ли быть щедрым, когда боишься, что не хватит?** — `READY FOR COACH FORMATION` после Owner confirmation;
 4. **От ведомого к способному быть рядом** — `RESERVE`.
 
@@ -815,7 +815,7 @@ Reader и SEO не потребовали пересобрать общую ар
 |---|---|---|
 | **Бог не начинает с чистого листа** | Coach formation; Reader promise pass | Bounded research Мф. 1; не ждёт другие темы |
 | **Можно ли быть щедрым, когда боишься, что не хватит?** | Может войти в ту же организационную волну | Самостоятельный stewardship research gate |
-| **Когда нужда в помощи кажется духовной слабостью** | Formation рядом с первым материалом | Longform только после bounded Theology finding; lived situation уже выбрана |
+| **Когда нужда в помощи кажется духовной слабостью** | Может войти в общую Coach formation wave | Bounded Theology finding закрыт; formation boundaries переносятся в Coach brief и VIA |
 
 ## Wave B — после уточнения человеческого входа
 
@@ -828,7 +828,7 @@ Reader и SEO не потребовали пересобрать общую ар
 
 Продолжающееся действие Христа, избрание / неизбрание, выгорание и уход из церкви не входят в ближайший Longform batch. Они развиваются только после отдельных Owner gates и не задерживают Near Horizon.
 
-Один blocker не задерживает весь Portfolio: Theology blocker материала 02 не останавливает 01; stewardship research не останавливает христологический кластер; неопределённость материала 04 удерживает только материал 04.
+Один gate не задерживает весь Portfolio: biblical research материала 01 и stewardship research материала 03 проходят независимо; Theology blocker материала 02 уже закрыт; неопределённость материала 04 удерживает только материал 04.
 
 ---
 
@@ -840,7 +840,7 @@ Reader и SEO не потребовали пересобрать общую ар
    Открывающий сезонный материал. Сильный human и search entry; bounded biblical research обязателен.
 
 2. **Когда нужда в помощи кажется духовной слабостью**  
-   Христологическое углубление через одну lived situation. До Coach formation требуется bounded Theology finding.
+   Христологическое углубление через одну lived situation. Bounded Theology finding завершён; установленные formation boundaries передаются Coach.
 
 3. **Можно ли быть щедрым, когда боишься, что не хватит?**  
    Переход к распоряжению ресурсами и доверию. Primary reader position — страх потерять безопасность при наличии возможности делиться.
@@ -865,7 +865,7 @@ Reader и SEO не потребовали пересобрать общую ар
 
 1. Подтвердить Proposed Near Queue из трёх материалов.
 2. Подтвердить перевод **От ведомого к способному быть рядом** в Near Reserve.
-3. Подтвердить выбранный human entry материала 02: нужда в помощи, переживаемая как духовная слабость.
+3. Подтвердить материал 02 с выбранным human entry и закрытым bounded Theology gate; не переоткрывать болезнь, инвалидность, травму или общую антропологию пределов внутри этой статьи.
 4. Подтвердить primary reader position материала 03: возможность делиться существует, но безопасность связана с удержанием запаса.
 5. Подтвердить, что **Воплощённая жизнь после праздника** остаётся внутренней архитектурой, а не публичным названием серии.
 6. Подтвердить календарный вердикт **SUPPORTING REFERENCE ONLY**.
@@ -896,7 +896,7 @@ Reader и SEO не потребовали пересобрать общую ар
 
 **Ownership returned to:** Owner.
 
-**Integrated proposal:** три Near positions; материал 04 переведён в Reserve; Far Horizon сохранён без активации.
+**Integrated proposal:** три Near positions готовы к Coach formation после Owner confirmation; Theology blocker материала 02 закрыт; материал 04 переведён в Reserve; Far Horizon сохранён без активации.
 
 **Owner decides:** состав, две уточнённые reader positions, внутренний статус общей архитектуры и календарный reference.
 
