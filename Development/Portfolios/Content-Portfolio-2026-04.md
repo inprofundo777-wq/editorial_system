@@ -1,18 +1,18 @@
-# Content Portfolio 2026-04 — Working Draft
+# Content Portfolio 2026-04 — Closed Content Portfolio
 
 ## Паспорт
 
 | Поле | Значение |
 |---|---|
 | **Документ** | Content Portfolio 2026-04 |
-| **Тип** | Working Portfolio Draft |
+| **Тип** | Closed Content Portfolio |
 | **Основание** | Content Portfolio 2026-02; Content Portfolio 2026-03; актуальные VIA и platform evidence |
 | **Владелец Portfolio** | Strategy Editor / Strategist |
 | **Ближний горизонт** | ориентировочно январь — начало февраля 2027; даты не закрыты |
 | **Дальний горизонт** | без обязательного срока реализации |
 | **Последнее обновление** | 02.12.2026 |
 
-> Документ является рабочим предложением Strategist. Он не меняет действующий публикационный маршрут, не активирует VIA и не становится Closed Portfolio до решения Owner.
+> Portfolio закрыт после Strategy Draft, независимых Reader и SEO Reviews, Strategy Integration, bounded Theology finding по материалу 02 и подтверждения Owner от 02.12.2026. Закрытие Portfolio не активирует Coach или VIA без отдельного handoff Owner.
 
 ## Карта формирования
 
@@ -25,9 +25,9 @@
 | + | Reader Portfolio Review | Reader | Независимая оценка Near и Far horizons |
 | + | SEO Portfolio Review | SEO | Search intent, Entry Pages, каннибализация и потенциал направлений проверены; findings переданы Strategist |
 | + | Strategy Integration | Strategist | Reader и SEO findings интегрированы; Near сокращён до трёх позиций; material 02 Theology blocker закрыт; материал 04 переведён в Reserve |
-| ± | Owner Review | Owner | Решение по интегрированной Near Queue, Reserve, Far Horizon и условиям Strategy Close |
-| 0 | Strategy Close | Strategist | Закрытый Portfolio после Reviews, интеграции и решения Owner |
-| 0 | Portfolio Handoff | Owner → Coach | Отдельная активация будущей production wave |
+| + | Owner Review | Owner | Интегрированная Queue, Reserve, Far Horizon и условия закрытия подтверждены 02.12.2026 |
+| + | Strategy Close | Strategist | Publication Queue, Reserve, Far Horizon и Coach handoff закрыты |
+| ± | Portfolio Handoff | Owner → Coach | Closed Portfolio готов; Coach и VIA ещё не активированы |
 
 ---
 
@@ -832,76 +832,170 @@ Reader и SEO не потребовали пересобрать общую ар
 
 ---
 
-# 12. Рекомендация Strategist после Integration
+# 12. Closed Content Portfolio
 
-## Proposed Near Queue
+## Publication Queue
 
-1. **Бог не начинает с чистого листа**  
-   Открывающий сезонный материал. Сильный human и search entry; bounded biblical research обязателен.
+### 01. Бог не начинает с чистого листа
 
-2. **Когда нужда в помощи кажется духовной слабостью**  
-   Христологическое углубление через одну lived situation. Bounded Theology finding завершён; установленные formation boundaries передаются Coach.
+**Portfolio position:** 01 / NEXT  
+**Readiness:** `READY FOR COACH FORMATION`  
+**Window:** после завершения действующей очереди; сезонный приоритет — первая доступная позиция около перехода к новому году.
 
-3. **Можно ли быть щедрым, когда боишься, что не хватит?**  
-   Переход к распоряжению ресурсами и доверию. Primary reader position — страх потерять безопасность при наличии возможности делиться.
+**Closed function:** Новое начало без стирания прошлого; Мф. 1 служит biblical foundation, а не подменяет человеческий вопрос.
+
+**Primary search question:** Как начать новый этап жизни, если прошлое нельзя просто оставить позади?
+
+**Required VIA gate:** bounded biblical research по Мф. 1:1–17 и ветхозаветным контекстам. Research Lab не требуется.
+
+---
+
+### 02. Когда нужда в помощи кажется духовной слабостью
+
+**Portfolio position:** 02  
+**Readiness:** `READY FOR COACH FORMATION`  
+**Window:** следующая позиция после материала 01; точная дата зависит от действующей рождественской очереди.
+
+**Closed function:** Раскрыть следствия воплощения через одну lived situation — стыд принимать уместную помощь у человека, связывающего верность с самостоятельностью и продуктивностью.
+
+**Primary search question:** Почему нужда в помощи кажется духовной слабостью?
+
+**Closed Theology gate:** `PASS WITH BOUNDED FORMATION REQUIREMENTS — MATERIAL THEOLOGY BLOCKER RESOLVED`.
+
+**Binding boundary:** Не расширять материал до болезни, инвалидности, травмы, выгорания или общей антропологии пределов; не превращать воплощение в рассказ о том, как Иисус «принял ограничения»; VIA-2026-027 остаётся upstream comparator.
+
+---
+
+### 03. Можно ли быть щедрым, когда боишься, что не хватит?
+
+**Portfolio position:** 03  
+**Readiness:** `READY FOR COACH FORMATION`  
+**Window:** после материала 02 либо в той же formation wave при сохранении публикационного порядка.
+
+**Closed function:** Исследовать щедрость как доверие и ответственное распоряжение у человека, который имеет возможность делиться, но связывает безопасность с удержанием запаса.
+
+**Primary search question:** Почему трудно быть щедрым, даже когда необходимое уже есть?
+
+**Required VIA gate:** bounded biblical / stewardship research. Реальная нехватка, долг, обязательные расходы и ответственность за зависимых не являются недостатком доверия и не становятся основной reader position.
+
+## Publication order
+
+```text
+01. Бог не начинает с чистого листа
+→ 02. Когда нужда в помощи кажется духовной слабостью
+→ 03. Можно ли быть щедрым, когда боишься, что не хватит?
+```
+
+Coach может организовать материалы одной formation wave только как три отдельных VIA. Пакетирование не объединяет Process Maps, не отменяет gates и не изменяет публикационный порядок.
+
+---
+
+# 13. Closed Reserve and Far Horizon
 
 ## Near Reserve
 
-- **От ведомого к способному быть рядом** — сильная corpus function, но пока не самостоятельный intent относительно VIA-2026-024.
-- **Щедрость властью** — downstream territory после проверки первого материала о щедрости.
+- **От ведомого к способному быть рядом** — сильная corpus function, но пока не доказан самостоятельный intent относительно VIA-2026-024. Для возвращения в будущую очередь нужны один relational context и outcome взросления / принятия ответственности.
+- **Щедрость властью** — downstream territory после проверки первого материала о щедрости; не включать в материал 03 как равный раздел.
 - **Церковный год после Рождества** — только при доказанной новой функции относительно VIA-2026-029.
 
-## Strategic conclusion
+## Far Development Horizon
 
-Три материала образуют достаточное ядро следующего Portfolio. Четвёртая обязательная позиция не нужна ради симметрии. Portfolio сохраняет внутреннее движение **история → пределы → ресурсы**, но не оформляется как публичная именная серия и не получает Entry Page до появления фактической навигационной необходимости.
+Far Horizon из раздела 7 подтверждён без изменения классификаций:
 
-Действующие VIA-2026-027–029 и текущий публикационный порядок остаются без изменений.
+- продолжающееся действие Христа в НЗ остаётся research-led asset;
+- избрание / неизбрание остаётся development research territory;
+- пасторство, лидерство и выгорание требуют external evidence landscape;
+- уход и дистанцирование от церкви требуют external research и lived-experience route;
+- Матфей 1–2 / Лука 1–2 остаётся Owner-gated research pilot candidate;
+- возможные серии, книга и supporting formats не становятся скрытым backlog.
 
----
+## Supporting reference
 
-# 13. Owner Decisions Required
-
-## Material decisions
-
-1. Подтвердить Proposed Near Queue из трёх материалов.
-2. Подтвердить перевод **От ведомого к способному быть рядом** в Near Reserve.
-3. Подтвердить материал 02 с выбранным human entry и закрытым bounded Theology gate; не переоткрывать болезнь, инвалидность, травму или общую антропологию пределов внутри этой статьи.
-4. Подтвердить primary reader position материала 03: возможность делиться существует, но безопасность связана с удержанием запаса.
-5. Подтвердить, что **Воплощённая жизнь после праздника** остаётся внутренней архитектурой, а не публичным названием серии.
-6. Подтвердить календарный вердикт **SUPPORTING REFERENCE ONLY**.
-
-## Non-blocking development decisions
-
-1. Отдельно решить, нужен ли Research Lab gate для bounded pilot Матфея 1–2 / Луки 1–2 после сезона.
-2. Research directions о продолжающемся действии Христа, избрании / неизбрании, выгорании и уходе из церкви не требуют решения для закрытия Near Portfolio.
-
-## Process decision
-
-После подтверждения интегрированного состава вернуть документ Strategist только для **Strategy Close**. Production handoff **Owner → Coach** разрешается отдельным решением после закрытия Portfolio.
+Различие 25 декабря и 7 января остаётся `SUPPORTING REFERENCE ONLY`. Самостоятельная публикация в блоге требует отдельного Owner decision, fact-check и VIA.
 
 ---
 
-# 14. Open Questions
+# 14. Strategy Close Record
 
-- VIA-2026-023 и VIA-2026-026 всё ещё не имеют Final Close в канонических VIA, несмотря на evidence публикации; синхронизация остаётся отдельной operational задачей и не блокирует Portfolio.
-- Фактические даты публикации VIA-2026-027–029 определят реальное окно старта новой очереди, но не её стратегический состав.
-- Финальный авторский H1 материала 02 может быть уточнён внутри VIA при сохранении закрытых human question и search boundary.
-- Календарный reference может остаться platform asset; самостоятельная публикация в блоге требует отдельного Owner decision и VIA.
+**Owner confirmation:** 02.12.2026.
+
+**Closed decisions:**
+
+1. Publication Queue содержит три позиции в порядке 01 → 02 → 03.
+2. Материал **От ведомого к способному быть рядом** перенесён в Near Reserve.
+3. Human entry материала 02 закрыт; bounded Theology blocker resolved.
+4. Primary reader position материала 03 закрыта вокруг возможности делиться и страха потерять безопасность.
+5. **Воплощённая жизнь после праздника** остаётся внутренней portfolio architecture, не публичным названием серии.
+6. Entry Page на старте не создаётся.
+7. Календарная тема остаётся supporting reference.
+8. Far Horizon не активируется и не получает обязательных сроков.
+9. Каждый материал получает отдельный VIA; production не активируется самим Strategy Close.
+
+**Non-blocking operational debt:**
+
+- VIA-2026-023 и VIA-2026-026 всё ещё не имеют Final Close в канонических VIA, несмотря на evidence публикации;
+- фактические даты VIA-2026-027–029 определят окно старта новой очереди, но не её состав;
+- финальный авторский H1 материала 02 может быть уточнён внутри VIA без изменения закрытых human question и search boundary.
+
+**Deferred Owner-gated decisions:**
+
+- запуск bounded research pilot Матфея 1–2 / Луки 1–2;
+- публичные выходы из исследования продолжающегося действия Христа;
+- развитие остальных Far research territories;
+- самостоятельная блоговая публикация календарного reference.
 
 ---
 
-# 15. Handoff
+# 15. Portfolio → Coach Handoff
 
-**Recommendation:** **STRATEGY INTEGRATION COMPLETE — READY FOR OWNER DECISION**
+**Canonical Portfolio:** [Content Portfolio 2026-04](Content-Portfolio-2026-04.md)  
+**Portfolio status:** `CLOSED`  
+**NEXT item:** 01 — **Бог не начинает с чистого листа**  
+**Why NEXT:** самостоятельный сезонный human / search entry и естественный переход от действующего рождественского цикла к новому началу без отрицания прошлого.  
+**VIA readiness:** `READY FOR COACH FORMATION / BIBLICAL RESEARCH GATE REQUIRED`
+
+## Closed strategic decisions Coach must preserve
+
+- Queue и порядок 01 → 02 → 03 закрыты.
+- Все три материала могут войти в одну formation wave только как отдельные VIA.
+- Материал 01 не превращается в справочную статью о родословии.
+- Материал 02 не переоткрывает общую тему воплощения, болезнь, инвалидность, травму или выгорание.
+- Материал 03 не объединяет деньги, время, таланты, внимание и власть в один обзор.
+- Материал 04, Near Reserve и Far Horizon не активируются автоматически.
+- Публичная серия и Entry Page не создаются.
+- Reader и SEO Reviews внутри VIA не проводят новый Portfolio selection без material deviation.
+
+## Material risks to preserve
+
+- Мф. 1 нельзя использовать как коллекцию ярлыков о «неидеальных людях».
+- Принятие помощи не оправдывает пассивность, перекладывание ответственности или нездоровую зависимость.
+- Щедрость не измеряется рискованностью и не обещает материального воздаяния.
+- Один research blocker не задерживает formation остальных материалов, но его собственный Draft не активируется до закрытия gate.
+
+## Batch permission after Owner handoff
+
+Coach может подготовить три отдельные VIA одной formation wave. Longform activation и прохождение gates остаются отдельными для каждого материала. Публикационный порядок сохраняется.
+
+## Condition for production activation
+
+Настоящий Strategy Close не активирует Coach. Следующее действие выполняется только по отдельному handoff:
+
+```text
+Owner → Coach
+→ открыть VIA Card 01
+→ при разрешённой batch formation подготовить отдельные VIA Card 02 и 03
+```
+
+---
+
+# 16. Final Handoff
+
+**Status:** `STRATEGY CLOSE COMPLETE — CLOSED CONTENT PORTFOLIO`
 
 **Ownership returned to:** Owner.
 
-**Integrated proposal:** три Near positions готовы к Coach formation после Owner confirmation; Theology blocker материала 02 закрыт; материал 04 переведён в Reserve; Far Horizon сохранён без активации.
+**Next authorized action:** `Owner → Coach` по канонической ссылке на этот Portfolio.
 
-**Owner decides:** состав, две уточнённые reader positions, внутренний статус общей архитектуры и календарный reference.
+**Not activated:** Coach, VIA, Longform, Research Lab и Far Horizon.
 
-**Next authorized handoff after acceptance:** **Owner → Strategist / Strategy Close**.
-
-**Production handoff after Strategy Close:** **Owner → Coach**; каждый материал получает отдельный VIA.
-
-**Stop boundary:** VIA не создаются; Coach, Longform, Research Lab и другие Editors не активируются; текущий публикационный маршрут не изменяется.
+**Current publication route:** без изменений до отдельного Owner handoff.
