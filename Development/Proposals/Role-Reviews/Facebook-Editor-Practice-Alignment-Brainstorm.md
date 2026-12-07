@@ -339,3 +339,79 @@ No fixed 6/7 daily posts, no rigid morning/evening schedule, length range, requi
 **Recommendation for Publication Master:** synthesize with independent Reader, Literary and Strategist input. Preserve the smallest common source/authority/status interface, but separate Facebook and Telegram literary identity, cadence and genre choice. Owner must decide two distinct candidate Change Sets before package formation; later independent Installation/Recovery and real-work validation must remain separate gates.
 
 **Return Route:** Telegram Editor → Publication Master → Owner. No permanent role package, canonical production file or authority is changed by this self-review.
+
+---
+
+## 9. Reader Board — comparative Reader / Human Entry consultation (2026-12-07)
+
+**Автор:** Reader Board / Human Entry Lens.  
+**Статус:** CONSULTATION SUBMITTED — FOR PM SYNTHESIS; NOT AUDIENCE ANALYTICS, INSTALLATION VERDICT OR PRODUCTION REWRITE.  
+**Evidence:** Platform-Packages README; Facebook Publications 12–15; Telegram packages 23–29 Nov and 30 Nov–6 Dec, including recorded Owner corrections; historical VIA-2026-012. Prepared copy was assessed as text offered to a reader. No claim is made that every item was published or that actual audience response is known.
+
+### 9.1. Reader-frame and evidence limits
+
+The pass tested first-read recognition, situational plausibility, clarity without source context, felt pressure to agree, trust, personal applicability and fatigue across consecutive items. It considered a Christian reader who may be beginning or continuing, tired or encouraged, in crisis or in a stable season. These are bounded reading positions, not invented demographic segments or measured reactions.
+
+No current text creates a material pastoral-safety blocker. The principal finding is cumulative: several individually acceptable posts can still produce pressure or artificiality when they repeat the same route — recognizable setup, explanatory turn, then a question whose preferred answer is already evident.
+
+### 9.2. Facebook — distinct reader findings
+
+**Publication 12, “После совета” — strong recognition; low-to-moderate explanatory pressure.** The situation is immediately legible to a reader who has advised someone and then struggled to release the outcome. “Нужно позвонить ещё раз?” is a convincing human thought. Trust weakens slightly after the scene: “Но он ведь услышал тебя”, the following generalization and the final question explain the same tension in three successive moves. The question is valuable, but it also makes the morally preferred answer easy to detect. An encouraged reader may receive it as useful self-examination; a tired reader may feel quietly corrected.
+
+**Publication 13, “Место для чужого ответа” — clear but visibly constructed; moderate pressure.** The meeting is plausible, yet it is so economical that every detail serves the lesson. “А ты в это время подбираешь возражение” is recognizable, but the final question already lands the post. The sentence after it supplies the approved interpretation and reduces the reader’s room to notice something personally. In a consecutive feed after Publication 12, the second direct-address correction and second self-examining question increase fatigue even though the subjects are not identical.
+
+**Publication 14, “Там, где ещё не мир” — strongest current human entry and strongest pastoral safety.** The family discussion about Christmas invitations contains real competing pressures: exclusion, forced reconciliation and exhaustion from mediation. The text does not promise that December will heal the conflict, does not command closeness and does not treat pretending as peace. This gives a reader in family crisis room to remain present without being blamed for unresolved relationships. The closing question is somewhat abstract (“честно позаботиться”), but its boundary — no demand that everyone become close by Christmas — protects the reader rather than pressures them.
+
+**Publication 15, “Третий Адвент: пастухи” — clear, low-pressure seasonal bridge.** The biblical sequence is easy to follow without prior article knowledge, and the archive link has an honest function. It offers less immediate personal recognition than Publications 12–14, but that is not a defect: the change of register gives the weekly queue needed breathing room. “Не ограничились удивлением” carries a faint exhortative possibility, yet the post does not turn it into a demand on the reader.
+
+**Facebook queue effect.** Publications 12–14 all move through second-person recognition toward a question. Read separately, each is serviceable; read consecutively, they risk making Facebook sound like a sequence of guided examinations. Publication 15 breaks that rhythm. The installation candidate should preserve whole-queue reader review as editor judgment, but should not require a fixed quota of scenes, questions or “human entries”.
+
+### 9.3. Telegram — distinct reader findings
+
+**23–29 Nov: variety is real, but applicability is uneven.** The initial Monday post gives a recognizable conflict between personal joy and another person’s pain, although its final bold explanation adds a lesson after the tension is already clear. Tuesday’s short dialogue is light and believable. Thursday offers the most mature distinction for a reader who has known loss: gratitude is not made into certainty about tomorrow. The first Friday blessing is trustworthy as Scripture but, as the Owner observed, gives a distressed reader little place to locate their own life. The revised Friday supplies unresolved conversations and a personally speakable prayer; this improves access, though the three-item list is a reusable editorial device and should not become the standard way to manufacture relevance. Saturday and Sunday allow biblical people and Christological announcement to carry more of the weight, which reduces pressure.
+
+**30 Nov–6 Dec: strongest where the reader can pray or choose; weaker where the author prescribes wonder.** Monday names concrete anticipatory fear and ends with a prayer a reader can actually say; it does not demand that fear disappear. Tuesday is an honest bridge: the questions create interest without pretending to complete the article inside the post. Friday’s long-term intercession is simple, recognizable and pastorally safe because it neither promises an answer nor assigns responsibility for another person’s change. Saturday is especially reader-friendly: all five publications are visible as a navigable field, and the reader is explicitly free to choose one rather than read the archive sequentially.
+
+The Thursday Mary–Elizabeth post begins with a clear biblical scene, but the interpretive sentence “Есть радость, которой хочется поделиться с человеком, способным понять…” stands slightly apart from the narrative and idealizes the meeting. A reader in crisis is not commanded to feel joy, so the risk is not pastoral coercion; the risk is distance — a polished statement placed beside the scene rather than grown fully from it. The final sentence explains the value of the meeting once more. Sunday’s Bethlehem post is clear and accessible, but “Как удивительно…” tells the reader what response is expected, and the final bold sentence repeats the incarnation point. An encouraged reader may welcome this; a tired reader may experience it as a prepared devotional conclusion rather than discovery.
+
+**Telegram queue effect.** Telegram benefits from permission to alternate Scripture, prayer, bridge, observation and navigation. Its main fatigue risk is not length but repeated devotional closure: a neatly isolated insight, a prescribed emotional response, or one more sentence after the biblical scene has already landed. Requiring a life vignette in every post would make this worse, not better.
+
+### 9.4. Historical VIA-2026-012 — useful contrast, not current performance proof
+
+The seven-day Facebook sequence is clear and pastorally attentive to a reader afraid that questions mean the end of faith. It may offer real relief to a beginning or crisis reader. Across the full week, however, nearly every post repeats the same internal route: uncertainty is named, a false conclusion is corrected, Scripture redirects the reader to Christ, and a final question asks for the intended application. Repetition reinforces the central distinction but also creates substantial thematic and rhetorical fatigue. The reader is repeatedly interpreted before being allowed to respond.
+
+This historical evidence supports two installation lessons: a coherent series still needs changes of reader position and emotional movement; and a correct central distinction should not be made to perform the entire work of every post. It does not show how an actual audience responded.
+
+### 9.5. Shared patterns and platform distinction
+
+**What builds trust on both platforms:**
+- a situation with genuine competing goods or unresolved consequences, not props arranged to prove a thesis;
+- Scripture or prayer that a reader can inhabit without first displaying the expected emotion;
+- permission for a conflict, fear, grief or question to remain unresolved;
+- an ending that stops when the scene, verse or question has already carried the meaning;
+- factual honesty about links and publication state.
+
+**What reduces trust or increases pressure:**
+- a final explanatory sentence after an effective question or biblical scene;
+- direct address repeated across a queue until the reader feels continuously examined;
+- a question whose wording leaves only one respectable answer;
+- generic lists used as shorthand for human reality;
+- “удивительно”, “нам важно”, “хочется увидеть” and similar phrases when they prescribe response rather than report the author’s actual encounter;
+- treating every text as if it must produce personal application immediately.
+
+The common durable interface may require attention to whole-queue repetition, known reader risks and truthful distribution status. It should not harmonize the literary identities. Facebook can sustain a social scene and reflective development; Telegram must retain the right to let a verse, prayer, fragment or brief biblical scene stand with little explanation.
+
+### 9.6. Severity and recommendations to Publication Master
+
+**No BLOCKER** was found for continued bounded production.  
+**Material installation findings:**
+
+1. Preserve an explicit whole-queue Reader check for cumulative pressure and repeated movement as part of the platform Editor’s own judgment, not as mandatory Reader approval.
+2. Name “one sentence too many” and “question with a predetermined respectable answer” as intervention signals for both roles.
+3. Preserve pastoral non-coercion: no required joy, reconciliation, certainty, relief, forgiveness timetable or return to closeness merely because the season or biblical theme is hopeful.
+4. Keep personal applicability distinct from manufactured concreteness. A personally speakable prayer, an honest choice, a biblical action or an unresolved question may provide entry without an invented domestic scene.
+5. Keep archive/navigation posts and deliberate bridges legitimate; not every item needs the same depth of self-recognition.
+6. Validate Facebook and Telegram separately in fresh context and later real work. The present consultation supports candidate documentation; it does not prove installation recovery or audience effectiveness.
+
+**Return Route:** Reader Board → Publication Master. Reader input is complete for this brainstorm. Literary and Strategist consultations remain independent and pending.
+
