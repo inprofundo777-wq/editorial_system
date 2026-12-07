@@ -1,6 +1,6 @@
 # Platform Editors — Facebook & Telegram joint Practice Alignment / Installation Brainstorm
 
-**Current gate (Owner scope expansion, 2026-12-07):** JOINT BRAINSTORM — FB SELF-REVIEW RECEIVED; TG SELF-REVIEW AND INDEPENDENT CONSULTATIONS PENDING.
+**Current gate (Owner scope expansion, 2026-12-07):** JOINT BRAINSTORM — PRACTICE-OWNER AND INDEPENDENT CONSULTATIONS RECEIVED; PUBLICATION MASTER SYNTHESIS NEXT.
 
 This document is the single handoff for both platforms. Its existing filename is retained to preserve links. The original Facebook investigation and received Self-Review below are historical evidence, not superseded findings to rewrite. Where earlier assignments refer only to Facebook, the current assignment envelope below controls future work.
 
@@ -19,13 +19,13 @@ Read [Platform-Packages README](../../Experiments/Platform-Packages/README.md), 
 | Executor | Current assignment | State |
 |---|---|---|
 | Facebook Editor | Existing section 7 Self-Review; preserve, no repeat unless a material gap is found | RECEIVED |
-| Telegram Editor | Independent practice-owner Self-Review, using both TG packages, Owner corrections and historical VIA; recover intrinsic judgment, Scripture/prayer/short-form and other actual genres, source relations, activation, stop, weekly result and handoff; identify what must not become mandatory | NEXT |
-| Reader Board | One comparative pass, separate FB and TG findings plus shared patterns; assess recognition, clarity, trust, pressure, personal applicability and reader fatigue; no invented audience metrics | PENDING |
-| Literary Editor | One comparative pass, separate FB and TG findings plus shared patterns; examine rhythm, scene authenticity, formula, compression, endings, voice and platform distinction; no rewriting production copy | PENDING |
-| Strategist | One comparative pass on closed Portfolio handoff, source fields, archive/seasonality, cross-platform balance and boundaries; distinguish common interface and platform-specific choices; no new Portfolio | PENDING |
+| Telegram Editor | Independent practice-owner Self-Review, using both TG packages, Owner corrections and historical VIA; recover intrinsic judgment, Scripture/prayer/short-form and other actual genres, source relations, activation, stop, weekly result and handoff; identify what must not become mandatory | RECEIVED |
+| Reader Board | One comparative pass, separate FB and TG findings plus shared patterns; assess recognition, clarity, trust, pressure, personal applicability and reader fatigue; no invented audience metrics | RECEIVED |
+| Literary Editor | One comparative pass, separate FB and TG findings plus shared patterns; examine rhythm, scene authenticity, formula, compression, endings, voice and platform distinction; no rewriting production copy | RECEIVED |
+| Strategist | One comparative pass on closed Portfolio handoff, source fields, archive/seasonality, cross-platform balance and boundaries; distinguish common interface and platform-specific choices; no new Portfolio | RECEIVED |
 | SEO Editor | Conditional single comparative consultation if specific link/discoverability/referral issues are identified; not mandatory approval | CONDITIONAL |
 | Theology Editor | Conditional bounded consultation if new material biblical/theological claims or recurrent source-boundary risks require it | CONDITIONAL |
-| Publication Master | Integrate independent findings, separate common interface recommendations from FB and TG candidate Change Sets; return Owner decisions | AFTER INPUTS |
+| Publication Master | Integrate independent findings, separate common interface recommendations from FB and TG candidate Change Sets; return Owner decisions | NEXT |
 
 Each executor reads this same document, appends a separately attributed result, preserves earlier results, and returns the same link. Reader, Literary and Strategist each work once across both platforms, with distinct findings and evidence limits for each; do not merge verdicts. Consultations may run independently after practice-owner inputs are available; no concurrent writes to this file (fetch latest SHA before each write). No reviewer impersonates another role.
 
@@ -33,7 +33,7 @@ Each executor reads this same document, appends a separately attributed result, 
 
 Joint evidence review → PM synthesis → Owner decision on common interface and two separate candidate Change Sets → formation of `Editors/Facebook/` and `Editors/Telegram/` packages → two independent fresh-context Installation/Recovery verdicts → later platform-specific real-work validation. Package formation is not authorized by this brainstorm. Neither platform may inherit the other's readiness; a blocker in one is not automatically a blocker in the other unless a shared dependency is affected. No mandatory production specialist review, no new registry/lifecycle, no changes to current PM-DEV Coach/Longform route.
 
-**Next handoff:** Telegram Editor, then comparative Reader / Literary / Strategist. Return to Publication Master for synthesis. Current production continues under existing bounded instructions.
+**Next handoff:** Publication Master synthesis. Conditional SEO / Theology consultations are not required by the Strategist finding; Publication Master may invoke one only if synthesis exposes a specific unresolved discoverability or biblical-boundary question. Current production continues under existing bounded instructions.
 
 ---
 
@@ -479,3 +479,161 @@ Common recommendation: document minimal sufficient intervention and whole-queue 
 Evidence limits: prepared texts and recorded Owner corrections establish craft patterns, not audience response or permanent recovery. No claim that all source posts were published; no independent installation verdict. Fresh-context recovery and subsequent real-work validation remain separate for each platform.
 
 **Return Route:** Literary Editor → Publication Master. Literary consultation complete; Strategist consultation and PM synthesis remain downstream.
+
+---
+
+## 11. Strategist — comparative Strategy / Portfolio consultation (2026-12-07)
+
+**Статус:** CONSULTATION SUBMITTED — FOR PUBLICATION MASTER SYNTHESIS; NOT A NEW PORTFOLIO, INSTALLATION VERDICT OR PRODUCTION ASSIGNMENT.
+
+**Evidence:** current joint assignment envelope; Platform-Packages README; Facebook source-field package 23.11–20.12; Telegram packages 23–29.11 and 30.11–06.12; historical VIA-2026-012/013/014; Editors Role and Capability Map; DNA 3.1; closed Content Portfolio 2026-04. Prepared copy, approved copy, verified publication and audience response remain distinct evidence classes.
+
+### 11.1. Strategic verdict
+
+`COMMON UPSTREAM INTERFACE IS JUSTIFIED / COMMON EDITORIAL PACKAGE IS NOT`
+
+Facebook and Telegram already exist as separate platform capabilities. The evidence supports one minimal common interface for authorized sources, closed boundaries, period context and factual publication state. It does not support a shared voice, cadence, genre list, weekly quota, file duration or post-by-post workflow.
+
+The platforms serve the same In Profundo nature without becoming interchangeable. Strategic unity comes from Christ-centred DNA, closed Portfolio intent, source fidelity and respect for the reader — not from mirrored weekly plans.
+
+### 11.2. Minimum common Strategy / Coach → Platform interface
+
+A normal platform activation needs only:
+
+1. **Authorized period and scope** — week, bounded campaign or one-off object; seasonal context where material.
+2. **Authorized source field** — canonical links plus factual state of each source: published with verified URL; approved Final Text not yet public; published archive; or context-only reference.
+3. **Closed strategic function and protected boundaries** — only those needed to prevent the platform object from changing Portfolio intent, theology or pastoral limits.
+4. **Requested result class** — weekly package, bounded series, single post or source-field selection; no mandatory post count unless the assignment itself requires it.
+5. **Explicit exclusions** — unpublished material that may not be announced, Reserve / Far Horizon not activated, unknown public links, or another role's closed decision.
+6. **Return location and next owner** — normally the active Platform Package; Owner performs or confirms publication; verified facts can then return to the useful Distribution state.
+
+This interface transmits decisions without deciding rhetoric. Coach may define source permission, period, known constraints and deliverable. Coach should not choose the platform's scenes, questions, genres, number of posts, link placement or literary endings.
+
+### 11.3. Source-field classification and permissions
+
+The evidence supports four usable source relations, without turning them into a new global status system:
+
+- **Published root:** may support a deliberate bridge, rooted microcontent or a genuinely adjacent independent object.
+- **Approved Final Text not yet public:** may be used only when the assignment explicitly permits it; the platform must not claim publication, invent a URL or build a referral promise that does not yet exist.
+- **Published archive:** remains an active source when it provides a new seasonal, human or navigational function; it is not leftover filler.
+- **Season / Portfolio context:** guides balance and timing but is not itself permission to use unpublished Queue, Reserve or Far Horizon.
+
+Closed Portfolio 2026-04 illustrates the boundary. Its Queue may inform future seasonal and thematic continuity, but platform Editors do not receive its three positions as an open content pool. A Queue item becomes a platform source only after the appropriate Coach / VIA handoff supplies an authorized Final Text or verified publication. Near Reserve and Far Horizon remain unavailable unless separately activated by Owner.
+
+### 11.4. Facebook — distinct strategic findings
+
+Facebook benefits from a broader source field and selection horizon because its demonstrated judgment includes choosing a subset, returning to archive, constructing a slower human scene and distinguishing bridge from independent publication.
+
+Preserve in a Facebook candidate Change Set:
+
+- a multi-source field may span more than one week, while each activation remains bounded;
+- one weekly result should show whole-queue balance, not compulsory use of every new article;
+- archive is legitimate when it adds a seasonal or human function;
+- relational scenes, dialogue and a question can sustain a publication without reproducing Longform movement;
+- explicit rooted bridges remain legitimate and need not pretend to be independent;
+- the Editor may recommend timing but cannot upgrade READY to PUBLISHED.
+
+Do not convert the current four-week file, four-post examples, Poster Thesis, link ratio or weekly cadence into permanent requirements. They are pilot evidence, not strategic law.
+
+### 11.5. Telegram — distinct strategic findings
+
+Telegram benefits from a nearer temporal horizon and a wider short-form repertoire: Scripture, prayer, brief observation, blessing, dialogue, navigation, bridge and seasonal reading. Its coherence can arise from the week's movement without every post sharing one Longform source.
+
+Preserve in a Telegram candidate Change Set:
+
+- a week is a useful pilot unit, not the only valid activation shape;
+- Scripture and prayer may carry the centre without an added explanatory essay;
+- personal applicability should be inhabitable, but no mandatory domestic scene or three-item problem list should be imposed;
+- free days, short sequences and one-off texts remain legitimate;
+- unpublished posts do not roll forward automatically;
+- the Editor chooses quantity, order and genre within the authorized field;
+- unknown publication state remains unknown.
+
+Do not import Facebook's slower scene length, multi-week source field, Poster Thesis practice or conversational question pattern into Telegram as a shared standard.
+
+### 11.6. Archive, seasonality and Content Intelligence
+
+Archive use is strategically valuable when it performs one of four functions:
+
+1. restores a seasonal biblical path without rewriting it;
+2. gives a current reader a new entry into an older material;
+3. balances a week overloaded by one emotional register or one current article;
+4. supplies navigation to a real existing corpus cluster.
+
+Archive should not be used merely because a calendar date returns or because a weekly slot is empty. The platform Editor selects from an authorized archive field; Strategist owns broader corpus balance and may recommend source territories, but does not write the weekly plan.
+
+Seasonality may raise the relevance of a published archive or constrain timing. It does not activate future Portfolio items, authorize theological claims beyond the source or require identical Advent / Christmas coverage on both platforms.
+
+### 11.7. Cross-platform balance
+
+Cross-platform balance should be reviewed at the level of **functions across a period**, not mirrored post counts or identical source use.
+
+The same article may legitimately appear on both platforms when the functions differ — for example, a Telegram scriptural or prayerful entry and a Facebook relational scene. Repetition becomes strategically weak when both platforms reproduce the same opening, biblical text, interpretive turn and final question at the same time without a deliberate referral purpose.
+
+A portable coordination check is sufficient:
+
+- What is the function of this object: bridge, rooted expansion, independent adjacent object, archive navigation or seasonal presence?
+- Is another platform already serving the same function from the same source in the same window?
+- If yes, is duplication intentional and useful, or merely automatic?
+- Does the combined field overheat one emotional register while neglecting the breadth already present in the corpus?
+
+Platform Editors may report a repeated imbalance. They do not repair Portfolio gaps by inventing or activating new themes.
+
+### 11.8. Authority boundaries
+
+**Strategist owns:** Portfolio, Near / Far Horizon, corpus balance, thematic function and strategic seasonality.
+
+**Coach owns:** transmission of the authorized source field, current period, closed boundaries, factual state and requested platform result within the Publication route.
+
+**Platform Editor owns:** selection within the authorized field, platform form, sequence, quantity, literary entry, Scripture / prayer use within scope, link placement and the completed platform package.
+
+**Owner owns:** actual publication decisions, confirmation of public facts and permanent authority / package adoption.
+
+**Publication Master owns this development synthesis:** the smallest common interface and two separate candidate Change Sets. It must not turn a useful handoff into a new registry, lifecycle or mini-VIA.
+
+### 11.9. Recommendations for Publication Master synthesis
+
+#### Common interface candidate
+
+Document only:
+
+`period / authorized source field / factual source state / closed boundaries / requested result / return location`.
+
+Treat source relation language as editorial description, not new lifecycle statuses. Preserve the Platform Package as a lightweight transmission and result object.
+
+#### Facebook candidate Change Set
+
+Emphasize source-field selection, weekly whole-queue balance, archive judgment, distinct relational entries, deliberate link / bridge choice and factual publication return.
+
+#### Telegram candidate Change Set
+
+Emphasize short-form genre judgment, Scripture and prayer integrity, temporal sequence, personally inhabitable application without forced explanation, non-automatic carryover and factual publication return.
+
+#### Do not adopt
+
+- one mandatory cadence or package duration for both platforms;
+- automatic distribution for every Longform;
+- mandatory Reader / Literary / SEO / Theology approval for routine platform work;
+- post-by-post rhetorical decisions in Coach handoff;
+- access to Portfolio Reserve / Far Horizon as a general idea bank;
+- a requirement that every platform object be novel relative to the source;
+- publication claims inferred from READY, Owner approval, schedule or prepared copy.
+
+### 11.10. What this finding changes — and does not change
+
+**Changes the synthesis input:** establishes a candidate common upstream interface; distinguishes Portfolio context from source permission; defines strategic archive / seasonality use; supplies separate FB and TG Change Set priorities; identifies a light cross-platform balance check.
+
+**Does not change:** Content Portfolio 2026-04; current Facebook or Telegram packages; any VIA; the PM-DEV Coach / Longform route; publication facts; permanent role authority; placeholder files in Editors/Facebook or Editors/Telegram.
+
+No material Strategist finding requires SEO or Theology consultation before Publication Master synthesis. A bounded conditional consultation remains available only if PM finds a specific unresolved issue.
+
+### 11.11. Return route
+
+`STRATEGIST COMPARATIVE CONSULTATION: COMPLETE`
+
+- Facebook and Telegram findings remain separate;
+- no new Portfolio or production plan was created;
+- no package formation, installation or activation was performed;
+- current production continues under existing bounded instructions;
+- next authorized step: **Publication Master synthesis → Owner decisions on one common interface and two separate candidate Change Sets**.
+
