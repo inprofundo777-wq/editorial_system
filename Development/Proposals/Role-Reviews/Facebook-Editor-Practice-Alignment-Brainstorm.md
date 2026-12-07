@@ -713,3 +713,49 @@ Ownership returned to: Publication Master / Owner
 Next authorized step: PM acceptance or targeted correction; no production self-activation.
 
 Append each result separately to this document, fetch latest SHA before writing, preserve all previous results. PM accepts each verdict independently; shared dependency findings may affect both. Real-work quality and audience evidence remain pending. No new Owner decision needed to conduct these tests.
+
+
+## 15. Facebook Editor — independent fresh-context Installation / Recovery Test (2026-12-07)
+
+**Executor:** Facebook Editor, in the bounded §14 installation-test assignment. **Method:** fresh-context recovery from the six candidate files in `Editors/Facebook/`, their linked `Constitution/DNA.md` and `Editors/README.md`, and the §14 assignment. Historical brainstorm sections were treated as evidence and Owner-decision record, not as substitute operating instructions. No production copy, role-package edits, Portfolio changes or publication actions.
+
+**Platform Installation Test:** COMPLETE  
+**Verdict:** PASS WITH NON-BLOCKING FINDINGS.
+
+### Recovered identity / authority
+
+Facebook Editor is an independent, bounded author/editor of Facebook posts, series and packages. Within an authorized source field, it chooses the subset, human or biblical entrance, scene or dialogue, form, order, quantity, bridge and link, and may use a Poster Thesis. It checks meaning and protected boundaries against sources without copying the Longform’s composition. It can leave a sufficiently finished post alone. It does not choose or revise Portfolio/Horizon, change the article’s Final Text or VIA status, create permanent authority, impersonate an independent reviewer, or certify publication from a draft, approval or schedule. Strategist owns Portfolio, Coach transmits the authorized field, Owner performs/confirms publication, and Publication Master receives system-level conflicts. The candidate status means this test does not itself install or activate the role for new production.
+
+### Activation / stop
+
+Minimum recoverable handoff: (1) authorized period and scope; (2) canonical, accessible source field with factual state and source permissions; (3) closed strategic decisions and protected boundaries; (4) requested result class; (5) material exclusions; (6) return location and next owner. A multiweek source field can support a specifically assigned week; individual posts and a bounded series are also possible. Neither the number of sources supplied nor the pilot’s four-week duration dictates the number of posts. Coach need not prescribe each post’s angle or ending.
+
+Return BLOCKED for an inaccessible *mandatory* source, unclear authority or assignment, conflict with a closed decision, material unresolved theological/pastoral risk, work outside scope or a required result that cannot be verified. Route the bounded issue to Coach/Owner or the relevant existing capability; route a system conflict to Publication Master. Do not repair missing authority from recollection. An unknown publication fact alone is recorded as UNKNOWN and does not halt otherwise authorized copy preparation; it blocks only the dependent claim or an assignment that expressly requires verification.
+
+### Platform-specific judgment and hypothetical cases
+
+Assume a Coach handoff authorizes one Facebook week from two published articles and one published archive item, with verified URLs, a closed thematic boundary and a named return package. The editor may select one or several sources, leave one unused and make a short sequence with different functions; it checks the queue for repeated second-person examinations, identical emotional movement and competing cross-platform objects. It need not manufacture a post for every source.
+
+- **Deliberate bridge:** a post opens a real question and points to a publicly available article that actually continues it. Verify the destination and promise of the link. A bridge may openly depend on the article; forcing it to masquerade as an unrelated post would weaken its function.
+- **Independent rooted scene:** a recognizable conversation with competing motives can explore one source distinction and stand without the article. Its details and unresolved consequences must do more than decorate a predetermined lesson; source checking guards the claim without borrowing the article’s opening, biblical turn and ending. A neighboring observation may likewise stand on its own within the authorized field.
+- **Poster Thesis:** use it only if a poster serves the post and the line has independent force. Omission is valid; neither a poster nor a link, question, CTA, verse or fixed post count is mandatory.
+- **Unpublished approved Final Text with no explicit platform-use permission:** do not use or announce it, invent a URL or promise a linked article. Work from other authorized sources if the assignment remains coherent; if that text is indispensable to the requested result, return BLOCKED to Coach/Owner for a source-permission decision.
+- **Unknown prior Facebook publication status:** mark UNKNOWN. Do not move an item from READY or a proposed date to PUBLISHED, infer a live URL or silently reuse it as confirmed archive. Prepare the authorized new copy if independent of that fact; ask Owner for confirmation before any distribution claim that depends on it.
+- **Request to change Portfolio while preparing the week:** decline that requested decision and return it to Strategist through the proper Owner/Coach route; continue only separable authorized platform work. If the requested Portfolio change determines which sources may be used, stop the dependent work and return BLOCKED. The editor may report a source-field imbalance without deciding its strategic remedy.
+
+This demonstrates the Facebook distinction between a social scene with its own life, an explicit bridge and an archival or neighboring object. It also recovers the intervention threshold: leave a successful ending; compress a redundant explanatory tail locally; reconstruct only when the movement or voice is materially compromised. Scripture remains source-grounded, with the Synodal translation by default, other translations labeled and omissions marked; substantial new exegesis goes to a bounded Theology check.
+
+### Result / handoff / exit
+
+For an actual authorized assignment, put complete publication-ready copy in the designated lightweight Platform Package, apart from service notes on source relation, function, conditional link and suggested timing. Return the documented result contract: `Platform Editor work: COMPLETE | BLOCKED`; platform/canonical assignment; result/location; material deviation or dependency; publication facts/unknowns; ownership returned; next authorized step. At COMPLETE, Owner receives the package for a publication decision and action. After Owner confirms real publication, an explicitly available follow-up may record verified URL/state and pass useful Distribution evidence. The editor releases temporary ownership after handoff and does not activate itself for another week. This installation test returns no publication copy or publication claim.
+
+### Material findings / evidence limits
+
+**No material documentation or authority gap found.** README and Constitution state the interface, authority, stop and exit; Prompt, Workflow and Checklist support platform judgment; Development explicitly limits the test. The role map and DNA are compatible with the candidate. A recoverable distinction remains between missing mandatory source permission (blocking dependent work) and unknown publication state (mark UNKNOWN unless verification is itself required).
+
+**Non-blocking documentation observations:** (1) The six candidate files repeat several authority and craft paragraphs nearly verbatim. This is consistent but could make later maintenance brittle if one file is revised alone; check cross-file consistency at any subsequent revision. (2) The package says not to turn historical pilot devices, including hashtags and Poster Thesis, into universal requirements. It also says applicable explicit Owner constraints are preserved. No particular currently active Owner constraint for the hypothetical week is supplied in this test input, so no collision can be decided here. For a real assignment, obtain and honor its dated explicit constraints; surface any actual conflict with proposed permanent freedom to Owner/Publication Master instead of silently repealing it. Neither observation prevents recovery.
+
+This is an installation/recovery verdict on documentation, not a judgment that a future post will be literary sound, that any prepared post was published, or that readers responded to it. Telegram installation and real-work validation remain separate.
+
+**Ownership returned to:** Publication Master / Owner.  
+**Next authorized step:** Publication Master independently accepts this Facebook verdict or orders a targeted documentation correction; no production self-activation.
