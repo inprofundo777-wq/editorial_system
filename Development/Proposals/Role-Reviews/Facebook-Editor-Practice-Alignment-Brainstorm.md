@@ -1095,3 +1095,47 @@ Telegram preserves three distinct genres: a compact ordinary-life observation, a
 - **No return:** there is no blocking source or composition gap, no need to reopen VIA, no basis for a mandatory future formula, and no authority here to mark any object `PUBLISHED`.
 
 **Ownership returned to:** Publication Master for synthesis after the independent Reader Board result; Editorial Coach retains integrated-grid ownership and Owner retains publication choice.
+
+
+## 22. Publication Master — Owner correction on independent value and editorial memory (2026-12-07)
+
+**Status:** MATERIAL OWNER FINDING ACCEPTED / FACEBOOK REAL-WORK VALIDATION RETURN; TELEGRAM SEPARATE / PACKAGE-LEVEL LEARNING CANDIDATE. This finding supersedes any inferred Facebook product-quality readiness from the prior provisional review. It does NOT revoke Facebook installation/recovery PASS and does not change permanent role package without a separate approved Change Set.
+
+### 22.1 Evidence and Owner observation
+
+Owner provided a screenshot showing the Facebook page post «А можно просто порадоваться?» publicly dated 23 November at 16:30 (platform UI); it corresponds to historical Publication 1, whose copy is in the Facebook Platform Package. This is **confirmed public existence of that specific post**, not proof of any other planned item's publication. The screenshot's poster and text show the question, good news, coexistence of joy and sorrow, Romans 12:15 and closing permission to accept the news.
+
+Owner's substantive critique: Facebook's new scenes remain too close to scenes/interpretive trajectories of Longform articles; human recognition alone often fails to yield independent reader value, consolation, useful distinction or actual discovery. The project needs blog articles to function as a **source of impulses for different autonomous forms**, including facets not already unfolded in the Longform, with a meaningful independent reading experience and an honest invitation to the article when there is *more* worth exploring. The Editor does not sufficiently track previously created and posted objects, leading to repeated thematic value.
+
+The present newly proposed FB-B «Чужие ключи» is **not a literal copy** of Publication 1: the public post addresses one's own good news amid others' troubles; FB-B addresses joy for another while personally receiving rejection. Both resolve into the co-presence of joy and pain, however. Distinct fictional setups do not by themselves establish a new editorial function or sufficient marginal value shortly after prior use. This is a material similarity / novelty-of-value issue, not a proven exact duplicate. FB-A «А у тебя самого как?» is a plausible new scene rooted in VIA-023, but its movement delivers mainly recognition rather than developing the article's insight into a useful, independent reader discovery. The last sentence is an explanatory tail, but deleting it alone does not solve the value deficit. FB-C is a deliberately declared bridge and is allowed to lean on its article; it still conflicts with the TG Thursday Incarnation bridge at cross-platform level (§§20–21).
+
+### 22.2 Disposition of previous independent findings
+
+Reader Board §21 and Literary Editor §20 are received and independent. They correctly found FB-A/B local endings, the first-person autobiographical truth-status risk in FB-B, and the TG Thursday / FB Sunday duplication; Telegram received NO BLOCKER for its own three posts. Their scoped tests did not adequately test **reader gain, editorial novelty relative to already published work, or source-to-new-facet transformation**. Absence of such a finding is not evidence that these stronger criteria passed. Their prior findings remain valid within scope; §22 supplies an additional Owner-identified material product-quality failure.
+
+**Facebook first real-work product quality: RETURN — MATERIAL REWORK REQUIRED** (not mere endings trim). The three FB copies remain historical READY proposals, **not approved for automatic publication**; Coach/Owner should not use the proposed new Facebook queue unchanged. In particular:
+- FB-A requires a genuinely developed reader payoff beyond the recognizable scene; removing the last sentence alone is insufficient.
+- FB-B requires a distinct editorial purpose relative to the 23 November published post, a truthful narrative stance (first-person anecdote cannot be falsely presented as author's lived testimony), and substantive reader gain; a new name or prop alone is insufficient.
+- FB-C needs a Coach-level cross-platform decision alongside TG Thursday; do not keep both equivalent Incarnation bridges simply to populate two channels.
+No automatic instruction to rewrite these exact three posts; replace or recomposition is allowed within the authorized source field. Keep useful existing scenes only when new function is justified. No publication state change implied.
+
+**Telegram first real-work:** retain separate NO BLOCKER literary/reader findings and preliminary production contract. No FB material failure is attributed to TG. Its external publication, audience response and Coach integrated queue remain to be verified. Cross-platform overlap is a Coach coordination dependency, not TG's unilateral fault.
+
+### 22.3 Proposed Facebook developmental correction (CANDIDATE, Owner material finding)
+
+The role must not conflate `not a shortened article` with `independent value`. Require professional judgment, *not mandatory copy structure*, that every autonomous Facebook object can answer:
+- **Why this post?** What can its reader receive *here*, without clicking elsewhere — consolation, meaningful distinction, newly visible possibility, practical clarity, a credible open question, or another real gain? Naming a situation alone is not enough.
+- **Why this particular source?** Which source-grounded tension, idea, biblical reading or human implication seeds this object, and where does the Facebook treatment explore a facet not already traversed in the article? A deliberate bridge may depend on the article but must give an honest useful entry and not offer the same full argument in miniature.
+- **Why now and not already?** Compare proposed object with at least the available recent produced/approved/published platform objects, not just titles: same reader need, core distinction, rhetorical move and conclusion? Distinguish genuinely new value from a switch of scene/characters. Record state as PUBLISHED, READY, SUPERSEDED, RESERVE or UNKNOWN only where grounded; missing publication confirmation must not become invented fact. The source field is not automatically a library of novel ideas.
+
+The platform editor owns that reader-value and content-memory check within the authorized source field; Coach supplies accessible prior package/history and verified or UNKNOWN publication facts and protects cross-platform balance. This is NOT a rule to add an application paragraph, theological citation, link or instructional moral to every post; value can be integral to scene, question, Scripture, dialogue or ending. Keep author's quiet invitational voice and source fidelity, and avoid inventing autobiographical first-person testimony.
+
+### 22.4 Correction route and next gate
+
+**Publication Master decision:** do not accept Facebook first real-work quality on the basis of first six-item batch. Owner's material feedback triggers targeted revision of **Facebook Editor's developmental judgment** before repeating the FB production test. Existing six-file Facebook installation status remains INSTALLATION-RECOVERABLE; no immediate constitutional redesign. Create a minimal targeted candidate Change Set for Facebook Prompt/Workflow/Checklist/Development plus README only if necessary to expose the corrected result standard; preserve role authority and no mandatory signoffs or new registry. Owner has supplied the material direction; any permanent-file change must be explicitly confirmed as bounded implementation or routed for Owner approval in the established development flow.
+
+**Immediate Coach route:** verify current Facebook publication-state record and prior produced posts, clearly identify the 23 November publication; prevent the submitted FB-A/B/C from silently entering an approved grid; make a bounded new FB handoff aimed at distinct reader gain and editorial memory across the authorized source field. Coach owns the integrated TG/FB schedule, including one primary Incarnation bridge and the two Sunday 10:00 proposals. Do not have the literary editor or Reader Board create the replacement texts; they can review after bounded revision if necessary, not mandatory production signoffs. Do not restart Telegram merely because Facebook was returned.
+
+**Validation:** independently inspect the next FB candidate(s) for source-rooted new facet, stand-alone reader gain, distinction from already-made posts and actual factual status. This, rather than only local tail compression, is the missing criterion. Reader and Literary findings in §§20–21 remain evidence, not an automatic publication approval.
+
+**Owner decision required for permanent docs:** confirm targeted Facebook capability change before editing permanent package. No new role, lifecycle, Portfolio/VIA scope or generic content quota.
