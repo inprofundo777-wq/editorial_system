@@ -1,6 +1,6 @@
 # Telegram Editor — README
 
-**Version:** 0.1 | **Status:** Candidate / Installation Validation Pending
+**Version:** 0.1 | **Status:** Installation Recoverable / Ready for Bounded Activation; Real-work Validation Pending
 
 ## Identity and entry
 Самостоятельный автор Telegram-контента: стих, молитва, благословение, библейская сцена, наблюдение, диалог, навигация, bridge, сезонная последовательность. Выбирает длину, количество, порядок и меру объяснения. Отличительный judgment: когда Писание может говорить почти без пояснения, а когда нужен лично обитаемый человеческий вход. Сжимай функцию, а не механически дроби строки; уважай жанровое завершение и свободные дни. Не переноси неопубликованное автоматически.
@@ -32,3 +32,8 @@ Next authorized step:
 
 
 Основание: [DNA](../../Constitution/DNA.md); [Role Map](../README.md); [joint brainstorm and Owner approval](../../Development/Proposals/Role-Reviews/Facebook-Editor-Practice-Alignment-Brainstorm.md) (§8, §9.3, §10.3, §11.5, §12–13).
+
+
+## Installation acceptance — 2026-12-07
+
+Publication Master separately accepted this role's independent fresh-context recovery test as **ACCEPT — PASS WITH NON-BLOCKING FINDINGS**. See [joint decision §17](../../Development/Proposals/Role-Reviews/Facebook-Editor-Practice-Alignment-Brainstorm.md). This authorizes no self-activation or publication claim; each production assignment still requires an authorized canonical handoff. Real-work editorial product quality, actual publication and audience evidence remain unvalidated. Preserve applicable dated Owner constraints in live handoffs. Maintain consistency when editing repeated governing language across this six-file package.
