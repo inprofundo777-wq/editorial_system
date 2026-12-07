@@ -1,6 +1,6 @@
 # Platform Editors — Facebook & Telegram joint Practice Alignment / Installation Brainstorm
 
-**Current gate (Owner scope expansion, 2026-12-07):** JOINT BRAINSTORM — PRACTICE-OWNER AND INDEPENDENT CONSULTATIONS RECEIVED; PUBLICATION MASTER SYNTHESIS COMPLETE; OWNER APPROVED A+B+C; PACKAGE FORMATION COMPLETE; TWO INDEPENDENT INSTALLATION TESTS RELEASED.
+**Current gate (Owner scope expansion, 2026-12-07):** JOINT BRAINSTORM — PRACTICE-OWNER AND INDEPENDENT CONSULTATIONS RECEIVED; PUBLICATION MASTER SYNTHESIS COMPLETE; OWNER APPROVED A+B+C; PACKAGE FORMATION COMPLETE; TWO INSTALLATION TESTS ACCEPTED INDEPENDENTLY; REAL-WORK VALIDATION NEXT.
 
 This document is the single handoff for both platforms. Its existing filename is retained to preserve links. The original Facebook investigation and received Self-Review below are historical evidence, not superseded findings to rewrite. Where earlier assignments refer only to Facebook, the current assignment envelope below controls future work.
 
@@ -805,3 +805,35 @@ This is a documentation recovery verdict only. It does not validate future prose
 
 **Ownership returned to:** Publication Master / Owner.  
 **Next authorized step:** Publication Master accepts this Telegram verdict independently or requests a targeted documentation correction; no production self-activation.
+
+
+## 17. Publication Master — independent acceptance and readiness closure (2026-12-07)
+
+**Input:** §15 Facebook and §16 Telegram fresh-context Installation / Recovery Tests; six v0.1 candidate files in each canonical folder; approved §13 A+B+C; §14 bounded assignment.
+
+### 17.1 Facebook — separate acceptance
+
+**Verdict:** ACCEPT — INSTALLATION / FRESH-CONTEXT RECOVERY PASS WITH NON-BLOCKING FINDINGS.
+
+The test retrieves Facebook identity, Coach/Strategy/Owner/PM boundaries, authorized source and permission contract, STOP/BLOCKED conditions, specific authorial distinction of deliberate bridge / rooted scene / Poster Thesis, unknown publication status and explicit handoff/exit. Hypothetical cases exercise the material boundaries. No evidence of a conflicting role claim or omitted material instruction. Non-blocking maintenance debt: duplication of governing language across files; dated Owner constraints must be present in live assignments rather than presumed. No change required for this installation gate.
+
+### 17.2 Telegram — separate acceptance
+
+**Verdict:** ACCEPT — INSTALLATION / FRESH-CONTEXT RECOVERY PASS WITH NON-BLOCKING FINDINGS.
+
+The test independently retrieves Telegram identity, authority and activation, stop, return/exit, scripture/prayer versus personal application judgment, free-day choice, non-automatic carryover, UNKNOWN versus verification-dependent publication facts, and escalation of new exegesis. No material contradictory or missing instruction. Non-blocking maintenance debt: repeated governing passages, explicit Owner constraints, and correctly distinguishing fact-unknown from verification as requested output. No change required for this installation gate.
+
+### 17.3 Cross-package disposition
+
+**Both installation tests are accepted independently.** The two v0.1 packages are **INSTALLATION-RECOVERABLE / READY FOR BOUNDED ACTIVATION**, not certified as consistently high-quality published content. The role files' original `Candidate / Installation Validation Pending` labels must be reconciled to this decision without altering authority; direct note in canonical README / Development is sufficient. No change to Editor role map, PM-DEV route, VIA lifecycle, Portfolio, publication facts or source permission. Existing bounded production may continue; new work still requires an authorized canonical handoff per README.
+
+**Known residual debt:** long repeated language across six-file packages (maintain consistency on revisions), live handoffs must state applicable dated Owner constraints, verified publication facts cannot be inferred from draft/approval/schedule, cross-platform duplication to be monitored as real-work learning. Real-work editorial product quality and audience evidence remain **NOT VALIDATED**. Do not equate installation recovery with them.
+
+### 17.4 Next authorized gate — bounded real-work validation (separate FB / TG tracks)
+
+Run one real authorized platform assignment for each role **only when a closed Coach/source-field handoff is available**. Judge platform-specific craft in the finished objects, whole-queue movement, source fidelity, non-coercion and handoff accuracy; record Owner editorial corrections and publication verification only from evidence. May use ordinary next scheduled platform production rather than create artificial content. One platform may pass before the other, without coupling their status. No blanket Reader/Literary/Theology/SEO reapproval; refer only material specific risks.
+
+**Publication Master acceptance:** COMPLETE.
+**Owner decision required now:** NONE.
+**Next handoff:** Editorial Coach / ordinary authorized platform assignment for real-work validation; Publication Master only on bounded system-level findings.
+**No new architecture or role authority created.**
