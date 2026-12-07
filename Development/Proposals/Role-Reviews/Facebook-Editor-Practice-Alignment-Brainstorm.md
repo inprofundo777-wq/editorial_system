@@ -1017,3 +1017,81 @@ For a reader following both In Profundo platforms, these are not merely related 
 
 **Return Route:** Reader Board → Publication Master. Platform Editors are not reactivated by this review. Publication Master disposes FB and TG validation separately after independent Literary input; Coach retains ownership of the integrated weekly grid, and Owner retains publication decisions.
 
+
+
+## 20. Literary Editor — first real-work comparative review (2026-12-07)
+
+**Status:** COMPLETE — TWO PLATFORM VERDICTS AND ONE COMBINED-QUEUE FINDING RECORDED; PRODUCTION COPIES NOT REWRITTEN.
+
+**Version boundary:** reviewed the current default-branch copies of the Facebook package at blob `72ae8442e11173b312aaf25b8012c923765ab94a` and the Telegram package at blob `fe7bfdb5266b111719302d2d2e094c358725a18e`. The six texts match the exact objects bounded in §19: FB-A/B/C and TG Tuesday/Thursday/Sunday. VIA-2026-027 was checked at blob `d80df34a511eeffb928a80c8333765b07d482d52` for the Tuesday source relationship. No later source-package change or divergence from §19 was found. All judgments below concern prepared `READY` copy, not verified publication or audience response.
+
+### 20.1 Facebook finding — `MATERIAL LOCAL REVISION`
+
+The Facebook set has credible human motives and three genuinely different forms. Its material weakness is narrower: in two of the three texts, the scene reaches an earned stopping point and is then followed by a sentence that explains the meaning already carried by the scene. Because this occurs in two autonomous posts, it is a queue-level literary pattern rather than a single optional trim.
+
+**FB-A — «А у тебя самого как?»**
+
+- **Evidence / strength:** the ordinary action of stacking chairs gives the conversation a believable social setting. The movement from community work to «— А у тебя самого как?» is clear without a manufactured crisis. «Он взял ещё один стул, поставил к стене» gives the pause physical form; «— Если честно, устал» is restrained and plausible.
+- **Evidence / weakness:** «Они не стали тут же искать решение. Убрали зал, вышли вместе и договорились созвониться в выходные» already completes the scene and shows friendship without solving the person. The following explanation — «Вопрос был обращён к нему самому. И ответить на него оказалось непривычно» — restates the distinction between his role and his person after the reader has understood it.
+- **Consequence (inference from the copy):** the final paragraph slightly converts a lived exchange into an illustrative example. The scene remains believable, but the authorial hand becomes visible at the exit.
+- **Minimal necessary recommendation:** revise only the explanatory tail; protect the chairs, the short answer and the unsolved departure. The cleanest earned stop is already present in the preceding paragraph. No link, Poster Thesis or added question is needed.
+
+**FB-B — «Чужие ключи»**
+
+- **Evidence / strength:** «Поздравление уже отправлено. Я не хотел бы забрать его обратно» is the strongest human line in the FB set. It holds generosity and disappointment together without making either emotion false. The first-person voice and the delayed arrival of the narrator's own rejection create an autonomous scene rather than a summary of VIA-2026-022.
+- **Evidence / weakness:** after «И всё же, открыв своё письмо, расстроился», the final sentence — «Можно искренне радоваться за человека и в тот же день прийти к Богу со своим разочарованием» — turns the unresolved doubleness into a finished proposition.
+- **Consequence (inference from the copy):** the post tells the reader what the scene means at exactly the point where the contradiction has become most recognizable. The reference to coming to God is pastorally permissible, but literarily it arrives as an attached conclusion rather than an action inside this scene.
+- **Minimal necessary recommendation:** make one local ending decision: either let the disappointment remain the earned stop or embody the turn toward God within the scene. Do not retain both the completed scene and a summary thesis. No article link is required.
+
+**FB-C — «Можно прийти без праздничного чувства»**
+
+- **Evidence / strength:** this text declares its bridge function and fulfils it honestly. «Можно прийти на богослужение усталым» is a recognizable entry; John 1:14 is used as an event not dependent on the reader's mood. The invitation «Если хочется задержаться на том, что это означает» is proportionate and does not demand festive emotion.
+- **Evidence / limit:** «Христос пришёл в настоящую человеческую жизнь» is abstract, but here it performs the bridge rather than closing a dramatic scene. The link is therefore functional, not promotional residue.
+- **Consequence:** no internal literary revision is required solely for FB-C. Its publication disposition depends on the combined-queue duplication below.
+- **Minimal necessary recommendation:** protect the non-coercive entry and explicit bridge status. Do not add a question, poster thesis or further devotional conclusion.
+
+**FB platform conclusion:** poster/link omission serves FB-A and FB-B; the link serves FB-C. The material correction is local and limited to the explanatory exits of A and B. The scenes, order and source assignments do not require return to composition.
+
+### 20.2 Telegram finding — `NO BLOCKER`
+
+Telegram preserves three distinct genres: a compact ordinary-life observation, a declared article bridge and a biblical scene. None requires a blocking or material platform-level rewrite.
+
+**TG Tuesday — «Тебе что-нибудь привезти?»**
+
+- **Evidence / strength:** the second message asking for bread is a credible small reversal. «Хорошо, когда человеку можно написать второй раз» lands on relationship rather than self-sufficiency and works without knowledge of the article.
+- **Source relationship:** VIA-2026-027 explicitly includes bodily limits, dependence and the need for help. The bread request is therefore a legitimate adjacent observation from that field, not a concealed summary of the Incarnation argument. The package also labels it as a neighboring observation and makes no documentary claim; no source link is needed.
+- **Non-blocking risk:** «Обычная просьба. Но её бывает труднее произнести, чем “я справлюсь”» interprets the scene, and the final «Хорошо, когда…» interprets it again. The two successive landings make the ending slightly over-complete.
+- **Optional local recommendation:** retain only the amount of interpretation needed for the desired warmth; do not add an article bridge or theological explanation. This compression is beneficial but not required for publication.
+
+**TG Thursday — Incarnation bridge**
+
+- **Evidence / strength:** the distinction between «Бог близко» as an absent feeling and John 1:14 as an event is clear. The post does not pretend to be autonomous: its question and link openly hand the reader to the article. Its function justifies the more explanatory rhythm.
+- **Evidence / limit:** the opening «После тяжёлого дня…» is broadly recognizable rather than scene-specific, and the final question carries several conditions at once («устаём, болеем или нуждаемся в помощи»). That is serviceable bridge prose, not a literary scene.
+- **Recommendation:** no internal change is necessary if this is the one Incarnation bridge retained in the combined queue.
+
+**TG Sunday — shepherds**
+
+- **Evidence / strength:** the post stays with Luke's sequence and does not convert «великая радость» into an obligation for the reader to feel cheerful. «Радостная весть застала их прямо на ночной страже» returns to the opening image without appending a moral, prayer prompt or correct response.
+- **Inference:** the final mention of the night partly echoes the opening, but the echo is compositional closure, not redundant explanation.
+- **Recommendation:** protect this ending and its restraint.
+
+**TG platform conclusion:** genre integrity, compression and biblical discretion are intact. Tuesday has one optional tightening opportunity; Thursday and Sunday need no independent literary correction. No audience-performance claim is made.
+
+### 20.3 Combined-queue finding — material deduplication before publication
+
+**Material evidence:** TG Thursday and FB Sunday both use the same VIA-2026-027 article, quote the same John 1:14 sentence, distinguish an absent present feeling from the objective event of the Incarnation, and end with an explicit invitation to the same article. Their human entries differ — fatigue before prayer in TG, lack of festive feeling at worship in FB — but their central movement and destination are substantially the same.
+
+**Consequence (literary inference):** three days apart, the second post is likely to feel like a platform adaptation of the first rather than a new encounter with the subject. This is not established audience response, but it is visible duplication in the prepared queue. Different platform labels do not by themselves create sufficient literary distance.
+
+**Minimal necessary recommendation:** publish only one of these two explicit Incarnation bridges in the 8–13 December combined queue. Hold the other for a later window or replace/recast it around a genuinely different function; changing only the opening example is insufficient while John 1:14, the feeling/event distinction, the same article and the same link remain. This is a Coach/Owner queue decision, not authorization for Literary Editor to rewrite either production object.
+
+**Sunday 10:00 simultaneity:** FB-C and TG Sunday are not literary duplicates: one is an article bridge about arriving without festive emotion; the other is a restrained gospel scene. Simultaneous release may split attention, but no textual evidence makes it a composition blocker. If both remain after the bridge deduplication decision, staggering their times is a reasonable distribution option, not a mandatory literary correction.
+
+### 20.4 Overall conclusion and handoff
+
+- **Facebook:** `MATERIAL LOCAL REVISION` — revise the explanatory tails of FB-A and FB-B; protect their scenes; FB-C is internally sound as a bridge.
+- **Telegram:** `NO BLOCKER` — preserve the three genres; Tuesday tightening is optional.
+- **Combined queue:** one material deduplication decision is required between TG Thursday and FB-C. Sunday simultaneity is non-blocking and belongs to integrated scheduling.
+- **No return:** there is no blocking source or composition gap, no need to reopen VIA, no basis for a mandatory future formula, and no authority here to mark any object `PUBLISHED`.
+
+**Ownership returned to:** Publication Master for synthesis after the independent Reader Board result; Editorial Coach retains integrated-grid ownership and Owner retains publication choice.
