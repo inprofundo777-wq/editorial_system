@@ -1,6 +1,6 @@
 # Platform Editors — Facebook & Telegram joint Practice Alignment / Installation Brainstorm
 
-**Current gate (Owner scope expansion, 2026-12-07):** JOINT BRAINSTORM — PRACTICE-OWNER AND INDEPENDENT CONSULTATIONS RECEIVED; PUBLICATION MASTER SYNTHESIS COMPLETE; OWNER APPROVED A+B+C; PACKAGE FORMATION ACTIVE.
+**Current gate (Owner scope expansion, 2026-12-07):** JOINT BRAINSTORM — PRACTICE-OWNER AND INDEPENDENT CONSULTATIONS RECEIVED; PUBLICATION MASTER SYNTHESIS COMPLETE; OWNER APPROVED A+B+C; PACKAGE FORMATION COMPLETE; TWO INDEPENDENT INSTALLATION TESTS RELEASED.
 
 This document is the single handoff for both platforms. Its existing filename is retained to preserve links. The original Facebook investigation and received Self-Review below are historical evidence, not superseded findings to rewrite. Where earlier assignments refer only to Facebook, the current assignment envelope below controls future work.
 
@@ -687,3 +687,29 @@ Owner may approve all, approve selectively, or return specific boundaries for re
 ## 13. Owner decision — 2026-12-07
 
 Owner explicitly approved all three proposals in §12.6 (A+B+C): common minimal interface, Facebook targeted package formation, Telegram targeted package formation. Authorization covers formation and documentation verification, not installation PASS or new production activation. Publication Master owns the formation wave; preserve separate packages and separate recovery verdicts. No change to PM-DEV route.
+
+
+## 14. Formation result and independent installation assignments — 2026-12-07
+
+**Formation:** COMPLETE — two v0.1 candidate packages, six documents each, all reread from GitHub. Canonical entries: [Facebook README](../../../Editors/Facebook/README.md), [Telegram README](../../../Editors/Telegram/README.md). PM documentation check confirms presence, common interface, authority boundaries, platform-specific craft, activation, stop, result/handoff/exit and candidate status. No role map or Coach package changes required for this bounded formation; no production activation. Initial multi-file operation reached tool-call limit; remaining files were completed separately and all twelve reread.
+
+**Gate:** independent fresh-context recovery tests released for both roles. Owner may forward this single link separately to Facebook and Telegram branches. Each test must be performed in fresh context independent of formation, using only its canonical role package, linked governing documents and this bounded assignment. Do not rely on old chat, practice-owner memory or the other platform's result to fill gaps. The historical brainstorm is evidence, not substitute operational instructions. No real production, no package edits.
+
+### Assignment FB — Facebook Editor
+Recover identity, authority, minimum activation input, stop, result/handoff/exit and FB-specific authorial judgment. Test hypothetical authorized multi-source weekly field, deliberate bridge versus independent scene, optional Poster Thesis, unpublished Final Text without permission, unknown publication status and request to change Portfolio. Demonstrate where to stop and return ownership. Report missing or contradictory instructions, including any inherited Owner constraints.
+
+### Assignment TG — Telegram Editor
+Recover identity, authority, minimum activation input, stop, result/handoff/exit and TG-specific authorial judgment. Test hypothetical authorized week, verse/prayer versus personally inhabitable reflection, free day, unpublished carryover, unknown publication status, and request for new material exegesis beyond source. Demonstrate where to stop and return ownership. Report missing or contradictory instructions, including any inherited Owner constraints.
+
+### Separate result contract
+Platform Installation Test: COMPLETE | BLOCKED
+Verdict: PASS — FRESH-CONTEXT RECOVERABLE | PASS WITH NON-BLOCKING FINDINGS | FAIL — MATERIAL DOCUMENTATION / AUTHORITY GAP | BLOCKED — TEST INPUT / ACCESS
+Recovered identity / authority:
+Activation / stop:
+Platform-specific judgment and hypothetical cases:
+Result / handoff / exit:
+Material findings / evidence limits:
+Ownership returned to: Publication Master / Owner
+Next authorized step: PM acceptance or targeted correction; no production self-activation.
+
+Append each result separately to this document, fetch latest SHA before writing, preserve all previous results. PM accepts each verdict independently; shared dependency findings may affect both. Real-work quality and audience evidence remain pending. No new Owner decision needed to conduct these tests.
