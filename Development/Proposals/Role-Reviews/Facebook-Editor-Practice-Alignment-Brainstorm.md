@@ -1,3 +1,42 @@
+# Platform Editors — Facebook & Telegram joint Practice Alignment / Installation Brainstorm
+
+**Current gate (Owner scope expansion, 2026-12-07):** JOINT BRAINSTORM — FB SELF-REVIEW RECEIVED; TG SELF-REVIEW AND INDEPENDENT CONSULTATIONS PENDING.
+
+This document is the single handoff for both platforms. Its existing filename is retained to preserve links. The original Facebook investigation and received Self-Review below are historical evidence, not superseded findings to rewrite. Where earlier assignments refer only to Facebook, the current assignment envelope below controls future work.
+
+## Current joint assignment envelope
+
+Both `Editors/Facebook/` and `Editors/Telegram/` have six one-byte placeholders (README, Constitution, Prompt, Workflow, Checklist, Development), verified on 2026-12-07. Both capabilities already exist in Editors/README.md. No new role is proposed.
+
+**One shared investigation, two separate installation candidates.** Review common source grounding, Coach handoff, distribution-state verification, Owner feedback, editorial independence and avoidance of process inflation together. Keep distinct authorial judgment, genres, reader experience, cadence and activation/result contracts. The pilot's one-week TG file and four-week FB source field are evidence, not automatically permanent requirements.
+
+### Evidence set
+
+Read [Platform-Packages README](../../Experiments/Platform-Packages/README.md), [Facebook package](../../Experiments/Platform-Packages/Facebook/2026/FB-2026-11-23--12-20.md), [Telegram 23–29 Nov](../../Experiments/Platform-Packages/Telegram/2026/TG-2026-11-23--11-29.md), [Telegram 30 Nov–6 Dec](../../Experiments/Platform-Packages/Telegram/2026/TG-2026-11-30--12-06.md), historical [VIA-012](../../../VIA/2026/VIA-2026-012.md), [VIA-013](../../../VIA/2026/VIA-2026-013.md), [VIA-014](../../../VIA/2026/VIA-2026-014.md), applicable role map and DNA. Distinguish prepared copy from actual publication and audience evidence.
+
+### Addressed assignments and return route
+
+| Executor | Current assignment | State |
+|---|---|---|
+| Facebook Editor | Existing section 7 Self-Review; preserve, no repeat unless a material gap is found | RECEIVED |
+| Telegram Editor | Independent practice-owner Self-Review, using both TG packages, Owner corrections and historical VIA; recover intrinsic judgment, Scripture/prayer/short-form and other actual genres, source relations, activation, stop, weekly result and handoff; identify what must not become mandatory | NEXT |
+| Reader Board | One comparative pass, separate FB and TG findings plus shared patterns; assess recognition, clarity, trust, pressure, personal applicability and reader fatigue; no invented audience metrics | PENDING |
+| Literary Editor | One comparative pass, separate FB and TG findings plus shared patterns; examine rhythm, scene authenticity, formula, compression, endings, voice and platform distinction; no rewriting production copy | PENDING |
+| Strategist | One comparative pass on closed Portfolio handoff, source fields, archive/seasonality, cross-platform balance and boundaries; distinguish common interface and platform-specific choices; no new Portfolio | PENDING |
+| SEO Editor | Conditional single comparative consultation if specific link/discoverability/referral issues are identified; not mandatory approval | CONDITIONAL |
+| Theology Editor | Conditional bounded consultation if new material biblical/theological claims or recurrent source-boundary risks require it | CONDITIONAL |
+| Publication Master | Integrate independent findings, separate common interface recommendations from FB and TG candidate Change Sets; return Owner decisions | AFTER INPUTS |
+
+Each executor reads this same document, appends a separately attributed result, preserves earlier results, and returns the same link. Reader, Literary and Strategist each work once across both platforms, with distinct findings and evidence limits for each; do not merge verdicts. Consultations may run independently after practice-owner inputs are available; no concurrent writes to this file (fetch latest SHA before each write). No reviewer impersonates another role.
+
+### Downstream gates
+
+Joint evidence review → PM synthesis → Owner decision on common interface and two separate candidate Change Sets → formation of `Editors/Facebook/` and `Editors/Telegram/` packages → two independent fresh-context Installation/Recovery verdicts → later platform-specific real-work validation. Package formation is not authorized by this brainstorm. Neither platform may inherit the other's readiness; a blocker in one is not automatically a blocker in the other unless a shared dependency is affected. No mandatory production specialist review, no new registry/lifecycle, no changes to current PM-DEV Coach/Longform route.
+
+**Next handoff:** Telegram Editor, then comparative Reader / Literary / Strategist. Return to Publication Master for synthesis. Current production continues under existing bounded instructions.
+
+---
+
 # Facebook Editor — Practice Alignment / Installation Brainstorm
 
 **Status:** DEVELOPMENT PROPOSAL — EVIDENCE REVIEWED / INDEPENDENT ROLE INPUT PENDING  
