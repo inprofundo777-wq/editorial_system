@@ -851,3 +851,52 @@ Prepare one common authorized source field and two distinct bounded handoffs for
 Use existing lightweight Platform Packages where appropriate; avoid duplicate files or rewriting earlier results. Each Editor returns complete publication copy and proposed placement, source/function and link conditions, factual status, next owner. Coach returns a compact combined publication grid after both results, with dates and platform, distinguishing READY from PUBLISHED and unresolved dependencies. Do not publish or claim publication. Real-work validation records separate FB/TG evidence, Owner corrections and material issues; no automatic specialist signoffs. Route only specific unresolved risks to existing capabilities. Return canonical handoff links and next action; no new Owner decision unless material authority/source conflict.
 
 **Next owner:** Editorial Coach. **Return:** two addressed platform handoffs, then integrated grid for Owner; system-level findings to Publication Master.
+
+
+## 19. Publication Master — first real-work evidence intake and two independent review assignments (2026-12-07)
+
+**Status:** BOUNDED MASTER INTAKE COMPLETE; INDEPENDENT LITERARY AND READER CONSULTATIONS ASSIGNED / PENDING; NO FINAL REAL-WORK QUALITY VERDICT.
+
+**Source objects (exact current 8–13 December 2026 copies):**
+- [Facebook Platform Package](../../Experiments/Platform-Packages/Facebook/2026/FB-2026-11-23--12-20.md), subsection `Результат Editor — новый проход 8–13 декабря`: FB-A «А у тебя самого как?» (09.12), FB-B «Чужие ключи» (11.12), FB-C «Можно прийти без праздничного чувства» (13.12). Older Publications 12–15 are **SUPERSEDED**, not current test objects.
+- [Telegram Platform Package](../../Experiments/Platform-Packages/Telegram/2026/TG-2026-12-08--12-13.md), subsection `Telegram Weekly Package — 8–13 декабря 2026`: TG Tuesday «Тебе что-нибудь привезти?» (08.12), TG Thursday Incarnation bridge (10.12), TG Sunday shepherds (13.12).
+- [Coach release §18](#18-real-work-validation-wave--editorial-coach-assignment-813-december-2026) and two installed platform packages; existing source-field permissions and explicit constraints are in each Platform Package.
+
+**Evidence class:** six prepared texts (three per platform), with platform-specific self-assessments and handoffs. Both platform Editors reported `COMPLETE`; all six copies are `READY`, **not** verified `PUBLISHED`. This is real authorized production evidence, not readership analytics, publication verification or an independent literary/reader verdict. Coach still owns the integrated weekly grid and public-facing return to Owner.
+
+### 19.1 Publication Master — bounded preliminary system reading
+
+- **FB:** three distinctive rhetorical constructions: scene after church meeting, first-person response to another's good news amidst own rejection, and explicit Incarnation article bridge. No fixed four-post quota, universal Poster Thesis, link or question; the earlier week is preserved as historical SUPERSEDED. FB-A's last sentence explains an effect already present in the gesture/dialogue, a potential *one sentence too many*. FB-B has a credible split between joy for another and one's own sorrow, but its final generalization may convert lived detail into an easy thesis. FB-C's arrival at a service without festive emotion respects pastoral freedom, but needs cross-platform differentiation.
+- **TG:** three distinct functions (request for bread as independent observation, explicitly linked Incarnation reflection, gospel scene of shepherds); free days and genre autonomy preserved. Tuesday ending is gentle but the leap from source VIA-027 to ordinary help needs source-relation scrutiny if treated as grounded rather than adjacent. Thursday uses the same published article and John 1:14 as FB-C three days later, and both counter the expectation of immediate felt closeness/joy. This is the **principal cross-platform duplication to review**, not an automatic blocker. Sunday stays with Luke 2:8–15 without demanding the reader reproduce the shepherds' emotion.
+- **Shared:** no evidence of automatic carryover or fabricated publication status; explicit article link is only where functional. The combined queue currently has FB Wed/Fri/Sun and TG Tue/Thu/Sun, creating **two Sunday objects at the same recommended 10:00 Tallinn**. This may be intentional platform-specific simultaneity; Coach/Owner should assess whether spacing, distinct roles or another date better serves the audience. Not a role-authority issue.
+- **Open limits:** actual posts/public response unverified; broader current recent-publication picture depends on Owner confirmations. No further SEO/Theology reviewer is warranted solely from these findings. If a specialist uncovers a specific materially new interpretation or link-promise issue, request only a bounded check.
+
+**Provisional Master judgment:** Both editors demonstrably used their platform-specific freedom and returned complete transfer-ready objects. This is **production contract / role-behaviour evidence**, *not yet* a PASS for platform-specific editorial quality; independent reviews and Coach's integrated grid remain to be examined. Do not silently rewrite text or promote READY to PUBLISHED.
+
+### 19.2 Addressed assignment — Literary Editor (independent)
+
+**Input:** read §19, the exact six current publication copies in the two linked Platform Packages, their context and §18; optional historical §10 for comparison, but do not infer a verdict from prior findings. Work independently of Reader; do not rewrite production objects, modify role packages or claim audience metrics.
+
+Deliver **two separate platform findings plus one combined-queue finding**:
+1. Facebook: scene autonomy, voice authenticity, ordinary dialogue, human motives, paragraph movement, explanatory tails, whether poster/link omission serves the copy and each ending's earned stop; inspect FB-A/B/C specifically.
+2. Telegram: genre integrity and compression, verse/prayer/biblical-scene discretion, source relationship of Tuesday bread request, Thursday bridge, Sunday shepherd scene, endings that stand without automatic moral or devotional conclusion.
+3. Combined: assess Thursday TG Incarnation / Sunday FB Incarnation duplicate (same John 1:14, close reading of promise, two different user functions?), simultaneous Sunday 10:00 rhythm, whether changes are local and optional or material for publication.
+
+Use `NO BLOCKER | MATERIAL LOCAL REVISION | RETURN / BLOCKING SOURCE OR COMPOSITION GAP` separately for FB and TG; classify evidence versus inference, exact text passages, consequences and minimal necessary recommendations. Do not prescribe a mandatory future formula. Append a dedicated `§20 Literary Editor — first real-work comparative review` to this same brainstorm, preserving all earlier sections and using latest file SHA; return this link. If further changes occurred in source packages, state exact version / current copy and compare with §19 before conclusions.
+
+### 19.3 Addressed assignment — Reader Board (independent)
+
+**Input:** read §19 and exact six current publication copies in linked packages, their source functions and §18; prior §9 is historical learning, not an outcome to rubber-stamp. Work independently of Literary; no rewriting, audience metrics or invented publishing evidence.
+
+Deliver **two separate reader findings plus one combined-queue finding**:
+1. FB-A/B/C: immediate reader recognition, plausibility, implied social/religious expectation, trust, fatigue and whether the exit pressures reader to a correct response; distinguish scene without link from deliberate bridge.
+2. TG Tue/Thu/Sun: a reader's ability to enter the bread-request episode without knowing article, clarity of Johannine bridge, accessibility of biblical Sunday to a tired or grieving reader, possible hidden obligation to feel joy.
+3. Combined: assess whether TG Thu and FB Sun feel like the same argument repeated three days apart, Sunday simultaneity, cumulative sense of being evaluated versus invited.
+
+Use `NO BLOCKER | MATERIAL LOCAL REVISION | RETURN / BLOCKING READER-TRUST GAP` separately for FB and TG. Explicitly identify strong passages worth protecting and distinguish risks inferred from text from observed audience response (none available). Recommend only interventions proportionate to demonstrated risk; do not impose an obligatory question or vivid scene. Append a dedicated `§21 Reader Board — first real-work comparative review` to this same brainstorm with latest SHA, preserve the other review, and return the same link. If §20 already exists, read it only to avoid write collision, not to inherit judgment.
+
+### 19.4 Return and next gate
+
+Literary and Reader each perform **one comparative pass across FB + TG** to reduce Owner handoffs, while preserving separate evidential verdicts. Sequence writes to this shared file; latest SHA before each append. The platform Editors are **not** to be reactivated yet. Coach's integrated weekly grid is still due under §18 and may proceed independently. After §20 and §21, **Publication Master** synthesizes evidence and separately disposes FB and TG first real-work validation (ACCEPT | CONDITIONAL ACCEPT | RETURN) with specific correction routing as needed. Owner performs publication decisions, not assumed by review. Record any durable package-learning as candidate change, not automatic permanent modification. No new Portfolio or VIA lifecycle.
+
+**Next handoff:** Literary Editor and Reader Board (independent; sequential shared-file writes) → Publication Master. Coach retains integrated grid ownership; Owner retains publication decision.
