@@ -837,3 +837,17 @@ Run one real authorized platform assignment for each role **only when a closed C
 **Owner decision required now:** NONE.
 **Next handoff:** Editorial Coach / ordinary authorized platform assignment for real-work validation; Publication Master only on bounded system-level findings.
 **No new architecture or role authority created.**
+
+
+## 18. Real-work validation wave — Editorial Coach assignment, 8–13 December 2026
+
+**Owner request:** prepare publication grid for Tuesday 8 December through Sunday 13 December, based on published articles and pre-Christmas period.
+**Executor:** Editorial Coach. **Scope:** Facebook and Telegram, two separate platform handoffs in one Coach pass. **Status:** RELEASED TO COACH.
+
+Read §17 and canonical [Coach](../../../Editors/Coach/README.md), [Facebook](../../../Editors/Facebook/README.md), [Telegram](../../../Editors/Telegram/README.md), [Platform-Packages pilot](../../Experiments/Platform-Packages/README.md). Inspect existing FB 7–13 December result, recent TG packages, actual publication confirmations and current published article/archive sources. Verify public URLs and source state; distinguish confirmed publication from prepared copy. Do not silently assume Monday publication or discard existing ready work. Preserve usable existing FB results; commission only gaps or material changes. If actual posting status cannot be established, mark UNKNOWN and isolate dependent decisions.
+
+Prepare one common authorized source field and two distinct bounded handoffs for 8–13 December. Use published articles and archive within Owner request; no unpublished Final Text, Queue/Reserve/Far Horizon activation or new Portfolio decision. Seasonal context: second Advent week (peace) moving toward third Advent Sunday (joy); verify relevant project/church convention if needed. Avoid forcing every object into Advent or article referral. Consider recent sequence, repetition, cross-platform overlap and reader rhythm; preserve each editor's discretion over quantity, genres, angles, composition, links and placement. No mandatory daily quota. Supply applicable explicit Owner constraints, protected boundaries, expected result and return location. Coach does not author platform copy or prescribe individual rhetorical moves.
+
+Use existing lightweight Platform Packages where appropriate; avoid duplicate files or rewriting earlier results. Each Editor returns complete publication copy and proposed placement, source/function and link conditions, factual status, next owner. Coach returns a compact combined publication grid after both results, with dates and platform, distinguishing READY from PUBLISHED and unresolved dependencies. Do not publish or claim publication. Real-work validation records separate FB/TG evidence, Owner corrections and material issues; no automatic specialist signoffs. Route only specific unresolved risks to existing capabilities. Return canonical handoff links and next action; no new Owner decision unless material authority/source conflict.
+
+**Next owner:** Editorial Coach. **Return:** two addressed platform handoffs, then integrated grid for Owner; system-level findings to Publication Master.
