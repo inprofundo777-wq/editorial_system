@@ -1,6 +1,6 @@
 # Platform Editors — Facebook & Telegram joint Practice Alignment / Installation Brainstorm
 
-**Current gate (Owner scope expansion, 2026-12-07):** JOINT BRAINSTORM — PRACTICE-OWNER AND INDEPENDENT CONSULTATIONS RECEIVED; PUBLICATION MASTER SYNTHESIS COMPLETE; OWNER DECISION NEXT.
+**Current gate (Owner scope expansion, 2026-12-07):** JOINT BRAINSTORM — PRACTICE-OWNER AND INDEPENDENT CONSULTATIONS RECEIVED; PUBLICATION MASTER SYNTHESIS COMPLETE; OWNER APPROVED A+B+C; PACKAGE FORMATION ACTIVE.
 
 This document is the single handoff for both platforms. Its existing filename is retained to preserve links. The original Facebook investigation and received Self-Review below are historical evidence, not superseded findings to rewrite. Where earlier assignments refer only to Facebook, the current assignment envelope below controls future work.
 
@@ -682,3 +682,8 @@ Owner may approve all, approve selectively, or return specific boundaries for re
 **Ownership returned to:** Owner.
 **Next authorized step:** Owner decision; upon approval, Publication Master coordinates formation of both packages in one wave, with separate documentation and installation gates.
 **Open validation debt:** fresh-context recovery, actual publication completeness, audience response and longitudinal quality. No material blocker to proposed formation.
+
+
+## 13. Owner decision — 2026-12-07
+
+Owner explicitly approved all three proposals in §12.6 (A+B+C): common minimal interface, Facebook targeted package formation, Telegram targeted package formation. Authorization covers formation and documentation verification, not installation PASS or new production activation. Publication Master owns the formation wave; preserve separate packages and separate recovery verdicts. No change to PM-DEV route.
