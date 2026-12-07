@@ -1139,3 +1139,58 @@ The platform editor owns that reader-value and content-memory check within the a
 **Validation:** independently inspect the next FB candidate(s) for source-rooted new facet, stand-alone reader gain, distinction from already-made posts and actual factual status. This, rather than only local tail compression, is the missing criterion. Reader and Literary findings in §§20–21 remain evidence, not an automatic publication approval.
 
 **Owner decision required for permanent docs:** confirm targeted Facebook capability change before editing permanent package. No new role, lifecycle, Portfolio/VIA scope or generic content quota.
+
+
+## 23. Publication Master — cross-review calibration from Role-Reviews archive (2026-12-07)
+
+**Trigger:** Owner explicitly requested inspection of the full `Development/Proposals/Role-Reviews/` folder to improve Facebook and Telegram after material FB finding §22. **Status:** RESEARCH / SYSTEM CALIBRATION COMPLETE, NOT A PERMANENT PACKAGE EDIT.
+
+### 23.1 Archive scanned and authority boundary
+
+Directory listing inspected: README; RR-2026-001 Longform, 002 Literary, 003 Theology, 004 Reader Board, 005 Strategy, 006 SEO, 007 Publication Master; Longform Practice Alignment Brainstorm and PM Synthesis; Publication Master Change Set; present FB/TG brainstorm; Recovery subfolders. Relevant analyses read and compared with §§19–22.
+
+The archive README explicitly marks Role Reviews historical/analytical, not operating instructions. No RR, brainstorm or retrospective becomes a current platform requirement without separate Owner-gated change. The new finding is not grounds for another role or mandatory gate.
+
+### 23.2 Strongest recovered lessons, matched to actual failure
+
+**RR-2026-005 — Strategy, §§3.1, 21, 23–24:** `Content Memory` is *not a title register*: preserve central question, angle, series, relation, status, likely repeat and possible next line. Strategy can identify over-developed angles, unexplored contexts and options to stop or postpone. This directly supports Owner's FB-B critique: different scenarios can repeat the same reader-value proposition. **Boundary:** Strategist owns corpus/Portfolio memory and strategy, not weekly composition or an obligatory approval pass. Coach should hand off accessible recent FB/TG copies and known publication facts; the platform editor must examine them rather than claim they were absent or merely compare titles.
+
+**RR-2026-002 — Literary, §§13–14, 16, 19:** repeated structure, emotional turns and endings across different items are a real literary defect, not merely identical words. Literary craft serves truth/clarity/human honesty, not ornamental beauty. This diagnoses the unnecessary explanatory tail but cannot establish content novelty by itself. **Boundary:** Literary owns a selective independent diagnostic lens; platform editor still authors and judges the post, and Strategist handles longer-horizon corpus balance.
+
+**RR-2026-004 — Reader, §§9, 14–19, 23–24:** `Life Recognition Map` is explicitly developing, not mandatory. Reader Board can assess how a situation is recognized across reader positions; *recognition is not agreement or evidence of value*. A post can be plausible and still leave a reader with little beyond recognition. No invented user response; no required Reader pass for all platform objects. **Platform author must own reader-gain judgment** as part of authorship.
+
+**Longform Practice Alignment PM Synthesis, §§4, 5.4, 7.5, 11.3:** an upstream brief should orient attention without precomposing its answer. Creative discovery must survive inside closed intent; `Reader Promise` is an offered function, not a demanded reader reaction. The same applies to Facebook/Telegram: Coach can transmit source territories and prior artifacts but must not supply prefabricated angles, an obligatory emotional payoff, or a full structure. Avoid turning the Owner's correction into `scene + lesson + link`.
+
+**RR-2026-003 — Theology:** source-grounded biblical thought must not degrade into an attached proof text or pastoral overclaim. A platform's useful reader gain may be scriptural, but it does not license invented exegesis; new material claims require bounded Theology access. The same risk can arise in both platforms but presently no new mandatory Theology gate is supported.
+
+**RR-2026-007 Master and README:** Master owns bounded system/role-interface repair, not each production text. Coach integrates the current platform queue; Owner approves permanent authority. Do not repair a platform authorial failure by permanently assigning its writing to Coach, Strategist, Literary or Reader.
+
+### 23.3 Facebook-specific actionable synthesis
+
+The prior FB candidate package recovered formal freedom (scene, post count, bridge, poster), but not enough **discovery-and-value judgment**. New candidate amendment should clarify, *without creating mandatory post fields*:
+- Determine reader gain inherent in the object, not just recognizability: a usable distinction, an honest consolation, a shift in what can be seen, an unforced practice, or a genuinely opened question. The text may end open, but must do meaningful work before stopping.
+- Explore a source-related *new facet*, meaning not only a new scene but also a new tension, implication, viewpoint, or human consequence; direct, honest bridges remain legitimate and may depend on the linked article.
+- Retrieve recent produced/READY/PUBLISHED/SUPERSEDED/RESERVE/UNKNOWN platform evidence within the authorized source field and compare **reader need → central insight → movement → ending / destination**, not titles or character names. State what is known; use previous public post 23 November as ground truth for one item.
+- If the new object delivers essentially the same value as a recent one, **replace, change function materially, postpone or decline the item** rather than manufacturing novelty or retaining weekly quota.
+- Never invent autobiographical first-person testimony. A constructed narrative voice must be transparent and natural, not presented as the author's documentary life.
+
+These are professional choices the Facebook Editor makes; not a new Specialist signoff, formal novelty score, Content Memory database or required explanatory ending. Source originality cannot be demanded when a deliberate bridge serves a real reader function.
+
+### 23.4 Telegram implications — preserve what passed; selective learning
+
+Telegram's first real-work Literary/Reader verdict was NO BLOCKER (§§20–21); do not infer a material defect from FB. Nonetheless RR-2026-005's semantic Content Memory is relevant to future cross-platform sequencing and repeated devotional movement. TG already demonstrates genre differentiation and source-conscious brevity. Maintain:
+- one clear function per object; Scripture, prayer or a short scene can stand with very little explanation;
+- meaningful reader gain **can be the text of Scripture or the act of prayer itself**, not an obligatory new moral or practical takeaway;
+- recognition must not be manufactured into a universal domestic vignette; avoid artificially making every post novel;
+- a knowingly repeated passage / source across platforms is acceptable when the *reader function* differs materially, not merely the opening paragraph;
+- Coach performs shared-window deduplication, not Telegram self-censorship based on unknown Facebook plans.
+
+No Telegram package correction is indicated by these recovered archives now; retain its independent real-work track. If repeated failures emerge in later TG practice, submit separate evidence rather than import FB rules.
+
+### 23.5 Minimal implementation route
+
+**Facebook:** targeted Owner-gated candidate Change Set for `Prompt.md` (positive authorship/discovery guidance), `Workflow.md` (light check of recent evidence and source-to-new-facet judgment), `Checklist.md` (one reader-gain and non-repetition check), `Development.md` (failure evidence / validation criteria); `README.md` only if a governing interface or result expectation actually requires it. Do not amend Constitution or create a separate content archive by default. Distinguish whether the requested change is strictly role judgment versus missing Coach historical input; correct both at their respective owners if needed.
+
+**Coach:** on next FB assignment supply available recent prepared/published posts plus verified statuses; avoid filling weekly slots by compulsory reuse of the same thematic conclusion. Continue to own integrated grid and cross-platform duplicate decisions. **Strategist:** optional bounded consultation only if a genuinely wider corpus/Portfolio imbalance is evidenced. **Reader/Literary:** optional bounded checks on revised output where material concerns remain, not a new permanent approval chain.
+
+**Next authorization:** request Owner approval for the *targeted FB package amendment* identified above, since §22 held permanent-file edits at Owner gate. Analysis of TG requires no parallel amendment. Existing FB installation status remains recoverable; its first real-work quality verdict remains RETURN until new evidence. No new role, registry, weekly quota, Portfolio change or new lifecycle.
