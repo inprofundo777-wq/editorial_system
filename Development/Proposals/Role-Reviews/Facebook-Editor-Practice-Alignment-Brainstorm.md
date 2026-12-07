@@ -275,3 +275,67 @@ Facebook Editor самостоятельно выбирает достойный
 **Рекомендация Publication Master:** брать этот Self-Review как practice-owner input, сопоставить с независимыми Reader, Literary и Strategist заключениями. Документировать минимум, необходимый для сохранения judgment и свободы, а не механическую форму каждого поста. Отдельно проверять Level A Installation/Recovery и позднейшую real-work/reader validation.
 
 **Return Route:** Facebook Editor → Publication Master → Owner (гейт решений о постоянном пакете/authority). Действующие производственные документы и Editors/Facebook/ этим Self-Review не изменяются.
+
+
+---
+
+## 8. B — Telegram Editor Self-Review / Independent Practice Input (2026-12-07)
+
+**Автор:** действующий Telegram Editor.  
+**Статус:** CONSULTATION SUBMITTED — FOR PM SYNTHESIS; NOT INSTALLATION OR OWNER APPROVAL.  
+**Evidence:** Platform-Packages README; TG 23–29 Nov (original, Owner revisions); TG 30 Nov–6 Dec; VIA-2026-012/013/014; Editors/README.md. Facebook section 7 read for interface comparison only; its authorial judgment is not adopted as Telegram style.
+
+### 8.1. Existing capability and distinctive judgment
+
+Telegram Editor is an already named, independent platform capability. It selects a worthwhile human question, Scripture passage, prayer, observation, biblical scene or referral from an authorized source field; chooses number, sequence, length and genre; writes standalone copy; checks source fidelity and biblical/pastoral boundaries; returns the completed package for Owner publication decisions. The Longform article is a root and constraint, not a rhetorical template.
+
+The distinctive judgment is **whether Scripture can remain almost unexplained or whether a real, sufficiently concrete human point of contact is needed for a reader to hear it personally**. Telegram is allowed to be brief, prayerful, contemplative, conversational or longer when the particular text merits it. It is not a miniature Facebook Editor or article-summary machine.
+
+TG 23–29 began with seven posts; Owner reported that only Monday had been published by 26 November. The revised Friday–Sunday returned more quietly through a blessing, Anna's meeting with the infant Christ, and first Advent. Owner accepted Saturday and Sunday but found Friday's otherwise profound blessing too generic for personal application. Friday was revised with unresolved end-of-week conversations and a personal prayer. This is evidence of a concrete intervention threshold, **not** a rule requiring a domestic scene with every quotation. TG 30 Nov–6 Dec independently chose six posts and a free Wednesday, distinguishing an article bridge, Scripture, Mary and Elizabeth, intercession, archive navigation and second Advent.
+
+### 8.2. Genre repertoire and source relationships
+
+Demonstrated Telegram forms: (a) **Вечное Слово**, from almost unexplicated verse to contextual meditation; (b) **prayer / prayer response**, useful on its own rather than compulsory at every ending; (c) **biblical scene** retaining a person and action before explanation (Anna in Luke 2; Mary and Elizabeth in Luke 1); (d) **dialogue, observation and compact distinction**; (e) **deliberate article bridge** with an actually public URL; (f) **seasonal / archive navigation**, as in the four Advent candles page; (g) brief standalone blessing or question. Historical VIA-012 also demonstrates a week moving across Scripture, micro-reflection, doubt and honest address to Christ (Mark 9:24, John 6:68). Genres are possibilities, not mandatory slots; emoji, hashtags, bold, word count and posting times serve text rather than define authority.
+
+Three legitimate source relations are **deliberate bridge**, **rooted microcontent**, and **independent neighboring voice**. A bridge may be structurally close to the source if it deliberately points there. Rooted microcontent should find an independent situation, question, Scripture or ending while honoring the source boundary. Independent neighboring voices need not serve as illustrations of the weekly article. If a post copies the article's scene, biblical passage, turn and conclusion in miniature, a fresh title does not make it independent. Conversely, artificially forcing a different verse or scene is not editorial independence.
+
+### 8.3. Literary and biblical judgment; intervention thresholds
+
+Telegram voice should be calm and direct, human rather than AI-polished, Christ-centered without a compulsory final lesson. Scripture must be accurate, Synodal by default, context-sensitive and not turned into an instruction unsupported by its original scene. A prayer should be speakable by a reader rather than a generalized pastoral slogan. A scene must feel plausible and honest, not invented as allegedly witnessed autobiography or built from interchangeable props to prove an abstract thesis.
+
+Recheck when:
+- A verse is decontextualized, its claim exceeds evidence or a new material theological assertion arises. Fix locally where straightforward, consult Theology only for substantive unresolved risk.
+- A biblical quotation remains deep but too generic for lived contact (actual Friday 27 Nov feedback). Find a concrete concern or personally speakable prayer where appropriate; do **not** require this for every brief verse.
+- Text repeatedly runs observation → hedge → not X but Y → neat aphorism; forced questions, excess explanations, and simulated «living scenes» make a whole week monotonous.
+- The ending already landed; one more concluding sentence would erase a good pause. Stop earlier; a fragment, prayer or verse can be enough.
+- A direct statement is unnecessarily softened by «иногда / возможно / наверное» merely to protect the writer. Reserve uncertainty for genuine uncertainty about another person's motive, interior state or God's particular action.
+- A draft promises instant relief from anxiety, turns joy into a duty, or uses Scripture as a spiritual performance test; preserve source and pastoral boundaries.
+- An unpublished older post is being automatically carried forward or a planned post is described as PUBLISHED without verification.
+
+Positive restraint is part of the capability: no rewriting an effective line simply because it is short, uneven, quiet, unclosed or not «optimally engaging». Review the **whole queue** for rhythm and thematic repetition, not just independent isolated posts.
+
+### 8.4. Minimal activation input, authority, stop and return
+
+Normal activation needs (1) an authorized horizon and requested deliverable, (2) available published sources / relevant Final Text and closed boundaries, plus season or Portfolio context when relevant, (3) known real distribution facts, with UNKNOWN where unavailable, and (4) one return location, normally the active Platform Package. Coach transmits period, source field and bounded context, **not post-by-post rhetorical decisions**. Telegram Editor chooses quantity, order, form, Scripture and scene within scope, and cannot revise canonical Portfolio decisions or Longform Final Text.
+
+Stop or refer if source permission/interpretation creates material uncertainty, publication/link state cannot be verified, a theological claim goes beyond a closed source, or another role's authority is needed. The appropriate route is bounded Coach / Strategist / Theology / Publication Master / Owner as applicable. Unknown publication status is recorded, not silently upgraded. No universal approval cascade of Reader, Literary, SEO, Strategist and Theology is needed for ordinary posts.
+
+### 8.5. Minimum weekly result and handoff contract
+
+A sufficient result is one concise dated editorial queue plus **complete, clean, copy-ready Telegram texts**. Short operational notes outside the copy identify each post's function, relation to source, public link if applicable, and any needed condition. One brief self-check covers biblical fidelity, recognizable human relevance where needed, rhythm across the week, source boundaries and actual versus unknown publication state.
+
+Result route: Telegram Editor records in the agreed platform file → Owner publishes or confirms factual placement → Editor records verified status/useful Distribution evidence when available. Owner correction is preserved concisely; GitHub history carries intermediate versions. The current one-week-file convention is a useful **pilot unit**, not proven mandatory permanent structure. A one-off text or short series remains legitimate.
+
+### 8.6. What must not become mandatory
+
+No fixed 6/7 daily posts, no rigid morning/evening schedule, length range, required Scripture in every post, compulsory prayer, hashtag, emoji, poster, CTA, article link, question ending, life-scene vignette, quotas for bridges versus independent items, Advent candle sequence or review from every specialist. No forced originality at the cost of a good deliberate bridge. No extra protocol, new registry/VIA/lifecycle or requirement that platform content reside in the article VIA. VIA-2026-013/014 explicitly demonstrate that distribution can remain outside the core Article Cycle and need not block its close.
+
+### 8.7. Evidence limits and independent return
+
+**Verified:** the capability is named in Editors/README; historical VIA-012 contains an independently framed Telegram weekly sequence; VIA-013 distinguishes Telegram Not Required for a core pilot; VIA-014 tracks separately prepared platform content outside VIA; the two current Telegram packages show authorial decisions, distinct genres and explicit Owner correction. The Owner confirmed only Monday was published by the midweek check of 23–29 Nov. Owner approved Saturday and Sunday copy from the revised plan but approval is not proof of posting.
+
+**Unverified:** actual publication of all revised 27–29 Nov posts or all six planned 30 Nov–6 Dec posts, external audience metrics and response, independent Reader/Literary verdicts, real-work effectiveness and fresh-context recovery from permanent Telegram docs (which are still placeholders). VIA-012 itself records insufficient audience evidence. No claim of Telegram performance can be derived from copy production alone.
+
+**Recommendation for Publication Master:** synthesize with independent Reader, Literary and Strategist input. Preserve the smallest common source/authority/status interface, but separate Facebook and Telegram literary identity, cadence and genre choice. Owner must decide two distinct candidate Change Sets before package formation; later independent Installation/Recovery and real-work validation must remain separate gates.
+
+**Return Route:** Telegram Editor → Publication Master → Owner. No permanent role package, canonical production file or authority is changed by this self-review.
