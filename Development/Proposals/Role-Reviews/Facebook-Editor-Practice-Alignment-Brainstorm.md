@@ -24,6 +24,38 @@ Working principle: **Existing Capability before New Structure; Capability before
 - `VIA/2026/VIA-2026-014.md` records Facebook formats prepared outside VIA and concludes VIA may track distribution location/state while platform production stays outside the core Article Cycle.
 - The present December weekly package cites VIA-024/025/028 as source and boundary evidence without turning those VIA into repositories of the platform copies.
 
+## 2A. Platform-Packages pilot evidence (added after full distribution-folder review, 2026-12-07)
+
+**New primary source:** [Platform-Packages README](../../Experiments/Platform-Packages/README.md). The folder contains one Facebook four-week source-field file and two Telegram weekly result files: [FB 23 Nov–20 Dec](../../Experiments/Platform-Packages/Facebook/2026/FB-2026-11-23--12-20.md), [TG 23–29 Nov](../../Experiments/Platform-Packages/Telegram/2026/TG-2026-11-23--11-29.md) and [TG 30 Nov–6 Dec](../../Experiments/Platform-Packages/Telegram/2026/TG-2026-11-30--12-06.md).
+
+### Controlling pilot distinction
+
+The pilot's explicit charter states:
+- Chat remains the editorial workshop. GitHub stores **lightweight transmission packages and the current Editor result**, not a comprehensive new workflow.
+- **Coach selects and supplies source material, period and necessary context**, but does *not* pre-interpret the platform Editor's entrances, genres, compositions, or individual-publication function.
+- Platform Editor works in its ordinary mode, decides how many publications, and writes the result in that same file's `Результат Editor` section.
+- **Telegram** uses one file around one article/week; **Facebook** uses one file containing a four-week field of new articles and archive, while each invocation covers only the *one specified week*.
+- Material Owner corrections can be briefly added after results; intermediary versions remain in GitHub history.
+- The pilot is **not a VIA, registry, lifecycle, or permanent role change**.
+
+These are **observed pilot operating rules**, not yet a permanent installed Facebook Constitution. Do not copy their file cadence into mandatory permanent law without reviewing the pilot outcome and Owner approval.
+
+### Cross-platform experimental evidence and lessons
+
+The Telegram pilot provides a useful *comparison*, not a Facebook template. Its 23–29 November package began with seven posts and went through bounded Owner revisions; the Editor's key learning was that an independent post needs its own human frame and personal applicability, even when Scripture is central. The 30 November–6 December package consciously differentiated a link bridge, an archive/navigation piece and several independent voices; it also recorded that output is not evidence of publication. These findings reinforce the cross-platform distinction between **source fidelity** and **composition reuse**, but Telegram-specific cadence, brevity and `#ВечноеСлово` conventions must not be imposed on Facebook.
+
+The Facebook four-week source-field pilot demonstrates a different editorial decision: access to multiple new and archive pieces, selection of a subset for a week, independent choices about publishable forms and careful distinction of `READY` vs `PUBLISHED`. It also preserves an Owner correction: **an article is a root, not copy to condense**. The future installation should retain this craft competence while not fossilizing the exact November–December number/timing of posts.
+
+### Additional review questions
+
+1. **Coach → Facebook boundary:** Does an assignment supply *sources, period, context, closed decisions and protected boundaries* without prescribing post-by-post rhetorical decisions? What are the exact exceptions requiring a bounded editorial constraint?
+2. **Distribution ownership:** Who carries the confirmed publication URL and status from Owner/publication action back to the platform package and Publication System? Neither `READY` nor scheduled timing proves public release.
+3. **Scope and cadence:** What must be preserved from the four-week Facebook source-field model, and what is merely a pilot convenience? Does Facebook choose individual publication quantity within an authorized period without a new approval for every post?
+4. **Avoid protocol inflation:** How to preserve a one-link package and GitHub revision history without turning it into VIA/registry/lifecycle and without creating automatic mandatory specialist rechecks?
+5. **Cross-platform learning:** Which lessons from Telegram and Facebook are shared principles, and which belong to platform-specific authorial judgment?
+
+**Revision to independent consultations:** Facebook Editor Self-Review, Strategist and Publication Master synthesis must read this Platform-Packages README and *both* Telegram examples as comparison evidence. Reader and Literary reviewers may use them selectively to identify cross-platform duplication or systematic formula, not to harmonize style. SEO remains conditional on a specific discoverability/link problem. No role is being independently invoked by this update.
+
 ## 3. Practice findings worth preserving
 
 ### 3.1 Strengths already demonstrated
