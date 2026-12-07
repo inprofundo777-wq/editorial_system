@@ -900,3 +900,120 @@ Use `NO BLOCKER | MATERIAL LOCAL REVISION | RETURN / BLOCKING READER-TRUST GAP` 
 Literary and Reader each perform **one comparative pass across FB + TG** to reduce Owner handoffs, while preserving separate evidential verdicts. Sequence writes to this shared file; latest SHA before each append. The platform Editors are **not** to be reactivated yet. Coach's integrated weekly grid is still due under §18 and may proceed independently. After §20 and §21, **Publication Master** synthesizes evidence and separately disposes FB and TG first real-work validation (ACCEPT | CONDITIONAL ACCEPT | RETURN) with specific correction routing as needed. Owner performs publication decisions, not assumed by review. Record any durable package-learning as candidate change, not automatic permanent modification. No new Portfolio or VIA lifecycle.
 
 **Next handoff:** Literary Editor and Reader Board (independent; sequential shared-file writes) → Publication Master. Coach retains integrated grid ownership; Owner retains publication decision.
+
+---
+
+## 21. Reader Board — first real-work comparative review (2026-12-07)
+
+**Автор:** Reader Board / Human Entry Lens.  
+**Статус:** CONSULTATION SUBMITTED — FOR PUBLICATION MASTER SYNTHESIS; NOT AUDIENCE ANALYTICS, PUBLICATION CONFIRMATION OR PRODUCTION REWRITE.  
+**Exact input read:** current FB subsection `Результат Editor — новый проход 8–13 декабря` (FB-A/B/C) and current TG subsection `Результат Editor — 8–13 декабря` (Tuesday/Thursday/Sunday), fetched immediately before this append; §18 and §19 read. §20 was not present at the latest fetch; this review remains independent. All six objects are READY; no actual audience response or PUBLISHED state is inferred.
+
+### 21.1. Facebook reader finding
+
+**Verdict: MATERIAL LOCAL REVISION.** There is no blocking reader-trust failure in the package as a whole. FB-C is publication-ready from the Reader perspective; FB-A has an explanatory tail after an earned stop; FB-B requires one factual/authorship clarification because first-person narration will normally be read as testimony.
+
+#### FB-A — «А у тебя самого как?»
+
+**Immediate recognition / plausibility:** strong. Helping with chairs after a church meeting, answering first through church tasks and pausing before “Если честно, устал” form a recognizable social and spiritual situation. The detail that they do not immediately search for a solution protects the scene from therapeutic simplification.
+
+**Strong passage to protect:**  
+> — А у тебя самого как?  
+> …  
+> — Если честно, устал.  
+> Они не стали тут же искать решение.
+
+The scene gives a tired ministry-involved reader permission to answer personally without promising that one honest sentence solves exhaustion.
+
+**Local risk — inferred from the text:** the final sentence, “Вопрос был обращён к нему самому. И ответить на него оказалось непривычно”, explains what the dialogue and physical pause with the chair have already shown. It does not create pastoral pressure, but it slightly reduces trust in the reader’s ability to understand and turns a living scene into a prepared illustration.
+
+**Proportionate intervention:** test the earned stop before the explanatory sentence. This is a local ending decision, not a request to add a question, link or lesson.
+
+#### FB-B — «Чужие ключи»
+
+**Immediate recognition / emotional truth:** strong. The coexistence of sincere joy for another person and pain after one’s own rejection is credible and pastorally useful. The post does not accuse the reader of envy and does not require the disappointment to disappear.
+
+**Strong passage to protect:**  
+> Поздравление уже отправлено. Я не хотел бы забрать его обратно. И всё же, открыв своё письмо, расстроился.
+
+This is the most human movement in the post because it allows two truthful reactions to remain together.
+
+**Material trust question — factual status unresolved:** the first-person “я” presents the episode as the speaker’s own lived experience. A normal reader will not interpret it as a hypothetical scene. The package does not state that this event is autobiographically true. If it is true, the first person strengthens trust and should remain. If it is constructed, publication unchanged risks a reader-trust gap by implying testimony.
+
+**Secondary local risk:** the final sentence accurately summarizes the distinction, but it moves from lived detail to an easily recognized devotional thesis. If the first-person fact is confirmed, the post can still stand; the Editor should only test whether the preceding paragraph already provides the fuller ending.
+
+**Required before release:** confirm that the first-person event may honestly be presented as the author’s experience, or locally change the narrative stance. This is not a demand to invent more detail.
+
+#### FB-C — «Можно прийти без праздничного чувства»
+
+**Recognition and pastoral safety:** strong. The entrance through fatigue at worship and inability to reproduce festive joy is accessible to an encouraged Christian and especially to a tired, ill or grieving reader. The post names no failure of faith in the absence of feeling.
+
+**Biblical clarity:** clear. The distinction between current emotion and the event “И Слово стало плотию” is understandable without requiring prior theological knowledge. “Если хочется задержаться…” leaves the article invitation genuinely optional.
+
+**Strong passage to protect:**  
+> Можно прийти на богослужение усталым. Услышать песню о радости и обнаружить, что самому радоваться сейчас трудно.
+
+No hidden obligation to feel joy was found. The text is a transparent bridge, so its dependence on the linked article does not weaken trust.
+
+### 21.2. Telegram reader finding
+
+**Verdict: NO BLOCKER.** All three TG objects are accessible without prior article knowledge where independence is claimed, and the explicit bridge clearly signals where fuller explanation lives. No local revision is required by Reader Board before publication, although combined-queue coordination remains material.
+
+#### Tuesday — bread request
+
+**Entry and autonomy:** strong. The dialogue is ordinary, compact and understandable without VIA-027. Writing again after initially refusing help is recognizable; bread keeps the need concrete without dramatizing it.
+
+**Strong passage to protect:**  
+> Пишешь снова: «Если будешь рядом, захвати, пожалуйста, хлеб».  
+> Обычная просьба. Но её бывает труднее произнести, чем «я справлюсь».
+
+The ending “Хорошо, когда человеку можно написать второй раз” invites recognition rather than evaluating the reader. The reason the person cannot go out remains unspecified; this openness allows several reader positions without manufacturing a crisis. No article link or biblical explanation is needed.
+
+#### Thursday — Incarnation bridge
+
+**Recognition and clarity:** good. A reader who cannot gather themselves for prayer can enter immediately. “Бог близко” is not used as a command to feel closeness; John 1:14 is presented as an event rather than a mood.
+
+**Strong passage to protect:**  
+> В такие минуты слова «Бог близко» могут звучать как описание чувства, которого сейчас нет.
+
+The question names fatigue, illness and need for help without promising immediate relief. As a bridge, it is clear what the article is expected to continue. The main risk is not inside this post but in its duplication with FB-C.
+
+#### Sunday — shepherds
+
+**Accessibility to a tired or grieving reader:** strong. The post recounts what the text says and does not demand that the reader reproduce the shepherds’ joy. “Великая радость” remains the angel’s announcement, not a test of the reader’s Advent state.
+
+**Strong passage to protect:**  
+> Радостная весть застала их прямо на ночной страже.
+
+This ending quietly joins proclamation to ordinary work without adding a moral, application question or promise. The word “радостная” belongs to the announced news; it does not become an obligation to feel festive.
+
+### 21.3. Combined FB + TG queue finding
+
+**Combined coordination finding: MATERIAL LOCAL REVISION before integrated release.**
+
+The six-object rhythm is varied: dialogue, church scene, bridge, first-person emotional conflict, biblical scene and seasonal bridge. Free days and the absence of repeated examination questions prevent the cumulative feeling that the reader is being continually evaluated. The queue is more invitational than the historical evidence reviewed in §9.
+
+The material issue is **TG Thursday + FB Sunday**. Both:
+- begin from an absent or difficult feeling;
+- distinguish felt closeness/joy from the accomplished Incarnation;
+- quote the same John 1:14 fragment;
+- direct the reader to the same article.
+
+For a reader following both In Profundo platforms, these are not merely related seasonal posts; they are substantially the same argument and referral repeated three days apart. Their surface entrances differ, but the reader movement and destination are the same. This is an inference from the copy, not observed fatigue data.
+
+**Proportionate coordination:** retain one as the week’s primary Incarnation bridge. The other should either be held, moved outside the immediate window, or given a materially different reader function by its owning Editor if Coach considers both placements necessary. Reader Board does not choose which platform must yield and does not rewrite either object.
+
+**Sunday simultaneity:** TG shepherds and FB-C are both proposed for 10:00 Tallinn. Their content is distinct enough to coexist, but simultaneous delivery creates a concentrated double Advent address for overlapping followers and prevents either from having its own reading space. This is a coordination issue, not a text defect. A modest time separation is sufficient if both remain on Sunday; no new content is required.
+
+**Cumulative pressure:** no material pressure to supply correct emotion, reconciliation, certainty or spiritual performance was found. FB-A invites honesty about exhaustion; FB-B permits joy and disappointment together; both Incarnation bridges detach truth from current feeling; TG Sunday keeps joy in the gospel announcement. The week therefore preserves pastoral safety across encouraged, tired and grieving reader positions.
+
+### 21.4. Minimal disposition for Publication Master / Coach
+
+1. **Facebook — MATERIAL LOCAL REVISION:** confirm the truth-status of FB-B’s first-person testimony; test the earlier earned stop in FB-A. Do not reopen FB-C on Reader grounds.
+2. **Telegram — NO BLOCKER:** no Reader-mandated text revision.
+3. **Combined queue — MATERIAL LOCAL REVISION:** do not release both Incarnation bridges unchanged in the same short cross-platform window without an explicit coordination decision; separate the two Sunday times if both Sunday objects remain.
+4. Preserve the strongest achieved qualities: no compulsory concluding question, no forced domestic vignette around Scripture, no demand for festive joy, and room for unresolved fatigue, disappointment and need.
+5. These findings do not establish audience response, publication effectiveness or PUBLISHED state.
+
+**Return Route:** Reader Board → Publication Master. Platform Editors are not reactivated by this review. Publication Master disposes FB and TG validation separately after independent Literary input; Coach retains ownership of the integrated weekly grid, and Owner retains publication decisions.
+
