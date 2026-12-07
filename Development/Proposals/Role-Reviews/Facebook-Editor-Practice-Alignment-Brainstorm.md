@@ -415,3 +415,67 @@ The common durable interface may require attention to whole-queue repetition, kn
 
 **Return Route:** Reader Board → Publication Master. Reader input is complete for this brainstorm. Literary and Strategist consultations remain independent and pending.
 
+
+---
+
+## 10. Literary Editor — comparative Literary consultation (2026-12-07)
+
+**Автор:** Literary Editor / independent selective capability.  
+**Статус:** CONSULTATION SUBMITTED — FOR PM SYNTHESIS; NOT INSTALLATION VERDICT OR PRODUCTION REWRITE.
+
+### 10.1. Scope and evidence
+
+Platform-Packages README; Facebook four-week field (particularly Publications 2, 8–15 and Owner correction); both Telegram weekly packages; historical VIA-012 platform sequences; VIA-013/014 distribution boundaries; Editors/README and Constitution/DNA.md (3.1). Earlier Owner literary feedback in this branch is supplementary development evidence, not proof of publication or audience response. The consultation is independent of the platform self-reviews; it does not repeat Reader Board's reader-position assessment. No production text is rewritten.
+
+DNA III–V and VII support fidelity to Scripture, restraint before the reader, clarity and distinct platform languages. Christological identity does not require an appended Christological sentence in every post.
+
+### 10.2. Facebook — distinct literary findings
+
+**Publication 12, «После совета» — local compression / preserve the living conflict.** The sequence «Может, не сумел объяснить? Не привёл самого важного довода? Нужно позвонить ещё раз?» is credible inner speech. Here modality belongs to the character's uncertainty and should remain. «Но он ведь услышал тебя», the generalization about another's choice and the final self-question perform overlapping interpretive work. Intervention threshold: shorten the explanatory tail only if it repeats what the scene and question already carry. The deliberate article bridge remains legitimate.
+
+**Publication 13, «Место для чужого ответа» — constructed scene and explained ending.** The meeting is plausible, but its details are almost entirely instrumental to the lesson. «А ты в это время подбираешь возражение» is the strongest concrete turn. The sentence after «Что произойдёт, если сначала дослушать?» anticipates the result of the question. Preserve the modest possibility that the decision will not change; do not make a lesson compulsory. A scene need not be expanded with decorative props to appear human.
+
+**Publication 14, «Там, где ещё не мир» — protect the scene's independent life.** The conflicting invitations, request to forget and exhausted mediator give the scene genuine competing concerns. The sentence «Праздничный стол ещё не накрыт, а непримирённость уже здесь» grows from that conflict. The two negative distinctions and abstract final question risk making the ending more editorial than the scene. The limits on forced reconciliation are material and must not be sacrificed for a sharper ending. No structural rewrite indicated.
+
+**Publication 15, «Третий Адвент: пастухи» — preserve genre difference.** «Пастухи пошли посмотреть» is a poster thesis derived from an actual action rather than an abstract topic. The biblical narrative and archive bridge suffice. «Они не ограничились удивлением услышанному» is an interpretive addition worth checking, not grounds for wholesale revision. No invented contemporary scene or self-examination question needed.
+
+**Positive controls:** Publication 2 («Раньше — два дня. Сегодня — час») allows anger and apology to coexist; the unresolved dispute remains real. Publication 9 («Пока ответа нет») distinguishes reading a whole psalm from living inside its first question; its last line remains close to the text. Publication 10 permits an unanswered question. Publication 8's opening dialogue is stronger than the protective frame «Есть что-то удивительно хорошее в таких встречах» that follows it. Publication 3's list of work, road, messages and cup is less distinctive than the author's actual encounter with the word «всё». These contrasts show why concreteness is not measured by the number of everyday objects.
+
+**Facebook-specific judgment:** Poster Thesis should have independent visual and verbal force, preferably arising from an action, tension or utterance where appropriate; it need not summarize the topic or repeat the first line. Facebook can sustain longer paragraphs, a social scene with competing motives, and a gradual reflective turn. Do not compress all posts into Telegram-like isolated lines. A whole queue of second-person scenes followed by self-examination questions becomes monotonous despite different themes. Preserve autonomous posts, deliberate bridges, archive and prayer without quotas.
+
+### 10.3. Telegram — distinct literary findings
+
+**23–29 Nov:** Monday's good-news scene has a recognizable tension, but after Rom 12:15 both the explanation and bold conclusion restate the distinction. Tuesday's dialogue «— Просто хорошо? — Да» is a useful positive control; the final two sentences are close in function, so test whether one is enough. Wednesday's «Вкусите» shows that a single scriptural word can carry a post; do not demand a life scene. Thursday's fear of losing a gift is concrete and the uncertainty is necessary; the final two statements on gratitude and future overlap, but preserve the distinction from a guarantee. Saturday's Mary scene has genuine narrative grounding; the invitation to reread familiar lines may be appropriate for Advent, but must not become the automatic application of every biblical observation. Sunday «Он пришёл» is a strong ending; protect the movement toward Christ rather than require another reader question.
+
+**Owner correction / Friday:** the recorded need for a personally inhabitable blessing is valid evidence of a particular intervention threshold, not a universal obligation to add a list of everyday problems. The earlier prayer and revised material should be treated as distinct editorial states where recorded; do not infer publication from either.
+
+**30 Nov–6 Dec:** the archive navigation has a complete practical function without a devotional moral. The Mary–Elizabeth scene is strongest when greeting, blessing and song carry the movement; «Есть радость, которой хочется поделиться…» and the following appreciation of the meeting risk adding a polished universal observation and then explaining it again. The Bethlehem post's «у Божьего обещания появляется адрес» gives a memorable concrete image, but «Как удивительно…» and «Бог вошёл в историю нашего мира» close the same movement twice. Preserve the actual geographical and biblical grounding. The prayer/intercession form and deliberate article bridge do not need to be judged by the same closure standard as a standalone reflection.
+
+**Telegram-specific judgment:** brevity is compression of function, not mechanical line fragmentation. A verse, prayer, dialogue, blessing, navigation or short observation can stand alone. Bold and line breaks should mark real changes of voice or attention, not manufacture depth. The right to leave a day free and to vary length and genre protects the channel's living rhythm; no compulsory question, prayer, aphorism or personal application at every ending.
+
+### 10.4. Historical contrast and shared literary mechanisms
+
+VIA-012 demonstrates real platform capability but also repeated movement across both sequences: uncertainty → corrective distinction → Scripture → Christological restatement → application. Facebook Monday/Tuesday/Wednesday and Thursday/Friday repeatedly return to the same tension through similar negative constructions and questions. Telegram Sunday evening similarly moves from a reframed question through several explanations to renewed address to Christ. The newer packages show greater genre freedom; this is evidence of compositional development, not proof of audience success. VIA-013/014 support separation of platform production from Article Cycle, not a literary performance verdict.
+
+Earlier Owner feedback supplies supplementary cases: «Есть странная привычка…» before the actual waiting speech; the same post's successive literary, theological and question endings; «однажды замечаешь странную вещь» before the work-day observation; and the Tuesday post's rooms metaphor inserted between ordinary life and the central claim. These are development cases from the branch, not necessarily current canonical production versions.
+
+The shared pattern is **editorial over-framing**: protective opening, conceptual bridge, protective ending. Each can be useful; the material defect is functional duplication. Explicit hedges (иногда, наверное, может быть) and indirect framing (есть странная привычка) are not lexical defects in themselves. Preserve genuine uncertainty about motives, future, interpretation and particular divine action. Remove only rhetorical hesitation that adds no meaning. Likewise, contrasts and short lines are legitimate when they arise from the material; repeated use across a queue is the issue. Do not replace one formula with a new mandatory direct-opening formula.
+
+A scene is alive when its particulars and unresolved consequences have meaning beyond proving the thesis. A biblical scene may provide that life without a contemporary vignette. If a citation needs a substantial disclaimer to prevent misuse, check the source choice rather than add layers of explanation; refer material unresolved exegesis to Theology. Do not remove necessary safeguards merely to improve rhythm.
+
+### 10.5. Portable judgment and intervention thresholds
+
+For both candidate packages, preserve the ability to ask: where does the text actually begin to live; what is the real tension; which sentences perform the same work; where has the text already landed; does the source speak or merely illustrate; what changes when the entire queue is read consecutively? These are judgment prompts, not mandatory output fields or a new checklist cascade.
+
+Intervention scale: leave → local compression or rhythm correction → material compositional finding only when the text's movement or voice is compromised. Protect useful roughness, ordinary speech, open endings and necessary uncertainty. Do not improve a successful text merely because it can be made smoother. Source fidelity means returning to the article to check boundaries, not borrowing its complete movement. Owner's article-as-root correction is supported; deliberate bridges remain legitimate.
+
+### 10.6. Disposition to Publication Master
+
+**Facebook:** no literary blocker to continued bounded production; material development priorities are autonomous scene movement, natural Poster Thesis, paragraph rhythm and restraint after questions.  
+**Telegram:** no literary blocker to continued bounded production; material development priorities are functional compression, genre-specific endings, direct but honest voice and freedom from repetitive devotional closure.
+
+Common recommendation: document minimal sufficient intervention and whole-queue literary judgment in both candidates, while keeping platform-specific examples and craft separate. Do not establish a lexical blacklist, obligatory scene, mandatory specialist signoff or uniform composition. Do not prescribe post-by-post rhetorical decisions in Coach handoff. No new role, lifecycle, production rewrite or permanent authority proposed.
+
+Evidence limits: prepared texts and recorded Owner corrections establish craft patterns, not audience response or permanent recovery. No claim that all source posts were published; no independent installation verdict. Fresh-context recovery and subsequent real-work validation remain separate for each platform.
+
+**Return Route:** Literary Editor → Publication Master. Literary consultation complete; Strategist consultation and PM synthesis remain downstream.
