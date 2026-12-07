@@ -1,6 +1,6 @@
 # Platform Editors — Facebook & Telegram joint Practice Alignment / Installation Brainstorm
 
-**Current gate (Owner scope expansion, 2026-12-07):** JOINT BRAINSTORM — PRACTICE-OWNER AND INDEPENDENT CONSULTATIONS RECEIVED; PUBLICATION MASTER SYNTHESIS NEXT.
+**Current gate (Owner scope expansion, 2026-12-07):** JOINT BRAINSTORM — PRACTICE-OWNER AND INDEPENDENT CONSULTATIONS RECEIVED; PUBLICATION MASTER SYNTHESIS COMPLETE; OWNER DECISION NEXT.
 
 This document is the single handoff for both platforms. Its existing filename is retained to preserve links. The original Facebook investigation and received Self-Review below are historical evidence, not superseded findings to rewrite. Where earlier assignments refer only to Facebook, the current assignment envelope below controls future work.
 
@@ -25,7 +25,7 @@ Read [Platform-Packages README](../../Experiments/Platform-Packages/README.md), 
 | Strategist | One comparative pass on closed Portfolio handoff, source fields, archive/seasonality, cross-platform balance and boundaries; distinguish common interface and platform-specific choices; no new Portfolio | RECEIVED |
 | SEO Editor | Conditional single comparative consultation if specific link/discoverability/referral issues are identified; not mandatory approval | CONDITIONAL |
 | Theology Editor | Conditional bounded consultation if new material biblical/theological claims or recurrent source-boundary risks require it | CONDITIONAL |
-| Publication Master | Integrate independent findings, separate common interface recommendations from FB and TG candidate Change Sets; return Owner decisions | NEXT |
+| Publication Master | Integrate independent findings, separate common interface recommendations from FB and TG candidate Change Sets; return Owner decisions | COMPLETE — §12 |
 
 Each executor reads this same document, appends a separately attributed result, preserves earlier results, and returns the same link. Reader, Literary and Strategist each work once across both platforms, with distinct findings and evidence limits for each; do not merge verdicts. Consultations may run independently after practice-owner inputs are available; no concurrent writes to this file (fetch latest SHA before each write). No reviewer impersonates another role.
 
@@ -33,7 +33,7 @@ Each executor reads this same document, appends a separately attributed result, 
 
 Joint evidence review → PM synthesis → Owner decision on common interface and two separate candidate Change Sets → formation of `Editors/Facebook/` and `Editors/Telegram/` packages → two independent fresh-context Installation/Recovery verdicts → later platform-specific real-work validation. Package formation is not authorized by this brainstorm. Neither platform may inherit the other's readiness; a blocker in one is not automatically a blocker in the other unless a shared dependency is affected. No mandatory production specialist review, no new registry/lifecycle, no changes to current PM-DEV Coach/Longform route.
 
-**Next handoff:** Publication Master synthesis. Conditional SEO / Theology consultations are not required by the Strategist finding; Publication Master may invoke one only if synthesis exposes a specific unresolved discoverability or biblical-boundary question. Current production continues under existing bounded instructions.
+**Next handoff:** Owner decision on §12.6 (A+B+C). No conditional SEO / Theology consultation required at this gate. Current production continues under existing bounded instructions.
 
 ---
 
@@ -637,3 +637,48 @@ No material Strategist finding requires SEO or Theology consultation before Publ
 - current production continues under existing bounded instructions;
 - next authorized step: **Publication Master synthesis → Owner decisions on one common interface and two separate candidate Change Sets**.
 
+
+
+---
+
+## 12. Publication Master — joint synthesis and Owner decision gate (2026-12-07)
+
+**Verdict:** TARGETED FORMATION OF TWO SEPARATE ROLE PACKAGES JUSTIFIED; COMMON HANDOFF INTERFACE JUSTIFIED; OWNER APPROVAL REQUIRED.
+
+### 12.1 Evidence disposition
+
+Sections 7–11 supply both practice-owner inputs and three independent comparative consultations. Reader and Literary identify no blocker to existing bounded production, but identify cumulative explanatory pressure and formulaic movement. Strategist confirms separate platform judgment and a common upstream interface. These findings justify documentation formation, not installation readiness or audience effectiveness. No specific unresolved SEO or theological question requires another consultation at this gate. Conditional specialist access remains available.
+
+### 12.2 Common interface candidate
+
+Adopt, subject to Owner approval, the smallest shared transmission contract: authorized period/scope; canonical source field and factual source state; closed strategic and protected boundaries; requested result class; explicit exclusions where needed; return location and next owner. Coach transmits authorized material without prescribing rhetorical decisions. Strategist retains Portfolio/Horizon and corpus balance. Platform Editor selects and authors within the field. Owner performs or confirms publication; Editor records verified facts and returns useful Distribution evidence. Publication Master governs system interfaces, not individual post composition.
+
+Published roots and archive may be selected within authorization; unpublished approved Final Text requires explicit permission; seasonal context is not permission to activate Queue/Reserve/Far Horizon. READY, approval and scheduled timing are not publication evidence. Keep platform packages lightweight, outside mandatory Article Cycle closure; no new registry, lifecycle or mandatory distribution for every VIA.
+
+Shared intrinsic judgment: fidelity to source without copying its composition; genuine human or biblical entry; non-coercion; minimal sufficient intervention; whole-queue check for repetitive movement, over-explanation and cross-platform duplication. These are professional judgments, not mandatory output fields or lexical prohibitions. Escalate only material unresolved issues to the relevant existing capability. Preserve current DNA and applicable Owner constraints; distinguish local editorial preferences from permanent rules.
+
+### 12.3 Facebook candidate Change Set
+
+Identity: bounded independent author/editor of Facebook posts, series and packages; owns selection, scene, composition, sequence, quantity, bridge/link choice and optional Poster Thesis within authorized field. Preserve deliberate bridges, rooted microcontent and independent neighboring observations; archive and broader source fields where useful. Intrinsic craft: credible social scenes, ordinary speech, genuine competing goods, natural paragraph rhythm, restraint after a question, whole-queue variety. Stop for inaccessible mandatory source, unclear authorization, material unresolved source/theological boundary or unverifiable required result. Return complete copy, recommended placement where relevant, source/link conditions, factual status and next owner. Do not mandate four-week files, four posts, poster, CTA, question ending or links.
+
+### 12.4 Telegram candidate Change Set
+
+Identity: bounded independent author/editor of Telegram short-form and other appropriate channel objects; owns genre, length, sequence, quantity, Scripture/prayer and degree of explanation within authorized field. Preserve verse, prayer, blessing, biblical scene, observation, dialogue, navigation, bridge and seasonal sequence as legitimate forms. Intrinsic craft: functional compression, personally inhabitable application without invented scenes, natural rhythm, genre-specific endings, ability to leave Scripture or prayer to carry meaning, free days and non-automatic carryover. Preserve project Bible translation and quotation rules. Same authority/stop and factual publication principles as FB, but distinct activation examples and result contract. Do not mandate daily posts, line count, prayer, verse, hashtags, emoji, question or application in every object. Existing explicit Owner constraints are not silently repealed; any conflict between a historical preference and proposed permanent freedom must be surfaced during formation.
+
+### 12.5 Formation and validation contract
+
+After Owner approval, prepare both six-file packages (README, Constitution, Prompt, Workflow, Checklist, Development) in existing role folders. Keep shared interface consistent without inventing a third role or duplicated competing authority. README exposes canonical entry, activation, boundaries, stop, result/handoff and exit; Constitution governs authority; Prompt/Workflow/Checklist operationalize judgment without overconstraint; Development records evidence and unresolved validation. Verify cross-file consistency and role map compatibility before releasing two independent fresh-context tests. Separate verdicts; one role cannot inherit the other's readiness. Later real-work validation evaluates platform-specific text quality and actual publication evidence separately from installation. No audience-performance claim without evidence. Current PM-DEV route remains unchanged.
+
+### 12.6 Owner decision
+
+One approval may cover all three linked but distinguishable proposals:
+- A: common minimal interface and lightweight Distribution model described in 12.2;
+- B: targeted Facebook package formation described in 12.3;
+- C: targeted Telegram package formation described in 12.4.
+
+Owner may approve all, approve selectively, or return specific boundaries for revision. Recommendation: approve A+B+C together; no evidence supports architecture redesign or another mandatory consultation. Approval authorizes formation and documentation verification, not a pre-emptive installation PASS or new production activation.
+
+**Publication Master work:** COMPLETE — SYNTHESIS.
+**Ownership returned to:** Owner.
+**Next authorized step:** Owner decision; upon approval, Publication Master coordinates formation of both packages in one wave, with separate documentation and installation gates.
+**Open validation debt:** fresh-context recovery, actual publication completeness, audience response and longitudinal quality. No material blocker to proposed formation.
