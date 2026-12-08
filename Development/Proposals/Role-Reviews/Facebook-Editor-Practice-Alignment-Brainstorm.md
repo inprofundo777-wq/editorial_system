@@ -1367,3 +1367,35 @@ Literary Editor: recover earlier concrete scenario recommendations if accessible
 
 ### Master synthesis and experiment
 Assess individual quality and longitudinal quality separately. Existing four 1–10 dimensions remain candidate pilot; composition should include cross-post formula diagnosis in a separate grid-level observation, not penalize a good individual text merely for using a familiar form. Observe genre/structure variety, reader-value overlap, Scripture reuse and article-related sequence without mechanical diversity scores. Keep GitHub grids as experiment surface; future Scripture index/card fields only after practical need is demonstrated. Append independently attributed addenda/results with latest SHA; preserve prior consultations. Master synthesizes after all five consultations and both platform addenda; no production rewrite or permanent package changes authorized.
+
+
+## 29. Master evidence recovery — historical DIST and Owner-intent capability (2026-12-08)
+
+**Status:** analytical finding / proposed next steps; no permanent change. Owner requests recovery of dispersed evidence, disposition planning and Master self-review. This extends §§25–28; independent consultation results remain valid within their scope.
+
+### Recovered sources and triggers
+- [DIST-001](../../Experiments/DIST-001-Starter.md), [DIST-002](../../Experiments/DIST-002.md), [DIST-003](../../Experiments/DIST-003.md), [DIST-004](../../Experiments/DIST-004.md): prior package production, Reader/SEO/Coach involvement, Entry × Scenario, independent channel selection, cross-channel diversity, Literary Practice Adjustment (§13 DIST-004). DIST-004 publication/observation not closed in its map.
+- [Facebook Scenarios](../../Experiments/Distribution-Library/Facebook-Scenarios.md) (9), [Telegram Scenarios](../../Experiments/Distribution-Library/Telegram-Scenarios.md) (8), [Post Scenarios](../../Experiments/Distribution-Library/Post-Scenarios.md) (15): existing reusable repertoire. Trigger: platform prompt redesign, repeated dramaturgy, genre planning. Lists mix functions and composition; develop rather than reinvent.
+- [August Evidence Synthesis](../../Experiments/Distribution-Evidence-Synthesis-2026-08.md) §§4–10,12: production and platform-native adaptation proven editorially on two sources; recurring structural repetition, identical questions, compression loss and decorative Scripture identified; scenario usefulness supported editorially, not audience performance. Trigger: any FB/TG redesign or production-capability claim.
+- [VIA-2026-014](../../../VIA/2026/VIA-2026-014.md) OBS-005–010, [VIA-012 Accepted decisions](../../Accepted/VIA-2026-012-Process-Decisions.md): historical process evidence and actual accepted decisions; distinguish implementation verification from decision.
+- [Master archived Thinking Framework](Recovery/Publication-Master/2026-09-10-pre-normalization/Thinking_Framework.md) §§1,3–6.2: explicitly teaches dialogue to clarify Owner intent, alternative interpretations, maturity of input and avoiding premature architecture. Current narrowed framework omits this positive capability. Recover within Publication System only, not former universal scope.
+- [Master Development](../../../Editors/Master/Development.md) PM-DEV-004: October recurring TG movement/protective framing; TEST/OBSERVE. [PM-DEV run](../../Validation-Runs/PM-DEV.md) Event 012: Owner-approved leadership continuity stabilization, documentation verified; new case demonstrates unresolved intent-discovery and evidence-retrieval competence, not automatic invalidation of prior recovery PASS.
+
+### Candidate disposition map (not Owner decisions)
+| Evidence cluster | Current evidence judgment | Proposed disposition / next test |
+|---|---|---|
+| Package production and platform adaptation | historically demonstrated on DIST-001/002 | retain established bounded capability; do not retest existence; current quality separate |
+| Repeated dramaturgy/endings | recurrent documented Aug, Oct and Dec | ready for Owner decision on positive repertoire guidance; test sustained improvement in current grids |
+| Scenario libraries | existing, editorial usefulness reported | reuse and refine; compare actual recent grid movements, not mandatory rotation |
+| Independent article-derived reader value | recurrent risk; FB December RETURN | test quality-first prompts with concrete new reader gain |
+| Scripture-use history | proposed need, no exhaustive index verified | retrieve current grids; assess missing metadata before new structure |
+| Cross-platform overlap | documented DIST-003 and December | candidate reaffirmation of editor retrieval + Coach coordination; test in next grid |
+| Master intent dialogue | historical capability explicitly documented; current execution gap | targeted restoration candidate, fresh practical validation on next open Owner idea |
+| Master evidence retrieval | present case of missed existing sources | test trigger-based recovery before new design; no second registry by default |
+| Reach/audience performance | not established | defer to proper owner and evidence, not infer from copy quality |
+
+### Proposed memory architecture question
+Development README already defines Proposal → Review → Accepted/Rejected → implementation; Workflows/System_Evolution.md describes observation routing but uses historical Master wording; Knowledge/README.md is empty; Architecture/Decision_Rules.md is empty. No dedicated repository-wide evidence map located by filename in current tree; not proof none exists inside documents. Prefer one lightweight navigation layer pointing to original evidence, trigger, bounded claim, disposition, decision link and next test/owner; no copying entire records. First audit existing evidence/decision registers and reconcile duplicate or superseded items. System-wide ownership and placement require Owner decision; Master scope remains Publication System. No new registry created here.
+
+### Current brainstorm integration
+All remaining consultations and platform addenda should use recovered DIST synthesis and libraries as baseline; already returned consultations need only bounded delta, not repeat. Master synthesis must distinguish recovered learning, newly proposed guidance and genuinely untested claims. Historical evidence does not authorize permanent rules. Current FB RETURN and TG NO BLOCKER remain. Owner self-review rating 3.5/5 is feedback, not independent validation. Proposed Master changes remain Owner-gated; prepare one targeted change set after recovery/disposition review, with no Constitution expansion.
