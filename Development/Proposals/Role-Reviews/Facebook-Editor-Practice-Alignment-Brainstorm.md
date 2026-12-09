@@ -1415,3 +1415,47 @@ Status: OPEN / bounded production test. Owner requested new FB/TG weekly coverag
 ### 30.1. Owner extension — seasonal source readiness and reserved slots (2026-12-09)
 
 Applies to the 14–20 December test and the current holiday period only; not a permanent source policy. Coach includes relevant planned VIA with at least an actual Final Text in GitHub even if not yet published. Distinguish approved Final Text from unapproved Final Text: the latter permits conditional preparation only, subject to final source verification. Record source state and dependencies. Published sources permit normal use; unpublished sources permit advance composition but no claim of publication or active referral before verified public availability. Independent posts may be released earlier only if their content is independently ready and does not depend on the unpublished article or unresolved approval. Where Final Text is not yet available, reserve an optional grid slot rather than invent content or assume a publication date. Coach may add a newly ready/published source after initial package formation; platform Editor decides whether to fill a reserve slot, replace an item or leave the grid unchanged, with local revision rather than compulsory full rewrite. Verify final text and public URL before releasing dependent posts. Preserve actual source status, seasonal relevance, platform autonomy and Owner publication authority. No mandatory reserved-slot count. Coach incorporates this extension in both canonical assignments; the §30 handoff remains the single entry.
+
+
+## 31. Facebook Editor — bounded compositional addendum to §26 (§28 assignment, 2026-12-09)
+
+**Status:** CONSULTATION COMPLETE. Experimental candidate only; permanent Prompt and production posts unchanged.
+
+### Recovered evidence
+
+[Facebook Scenario Library](../../Experiments/Distribution-Library/Facebook-Scenarios.md) contains nine labels: scene, recognition, case, contrarian distinction, biblical depth, shareable observation, discussion, bridge and personal-value conflict. [Post Scenarios Library](../../Experiments/Distribution-Library/Post-Scenarios.md) lists fifteen devices, including inner dialogue, case → distinction, biblical scene → present turn and open fork. Neither supplies a named historical list of exactly five or six complete FB movements. The six below are **new proposals**, not a recovered verbatim historical list.
+
+[RR-2026-002](RR-2026-002-Literary-Editor.md) §§13–14 documents repeated beginnings, emotional turns, meaning stages and endings. DIST-001 asks FB to develop compositional variety without a universal form. DIST-002 finds that distinct human entries may become identical posts through one scenario. DIST-003 detects cross-platform repetition of reader movement. DIST-004's Facebook selection map demonstrates recognition, dialogue, distinction, bridge and prayerful return in one historical experiment. The [August synthesis](../../Experiments/Distribution-Evidence-Synthesis-2026-08.md) distinguishes function from scenario; editorial variety is observed, audience effectiveness unproven.
+
+### Six candidate movements
+
+| Movement | What develops | Possible earned ending |
+|---|---|---|
+| Event → consequence | A person offers help, then asks for updates; the later message changes how the offer is heard. Care and privacy both matter. | A bounded answer or a real silence; no explanatory moral after the consequence. |
+| Dialogue → revised understanding | In planning a holiday meeting, one hears a refusal as rejection; new information shows a genuine limit without removing the disappointment. | A speakable next line, not a question testing the reader's empathy. |
+| Reflective inquiry → alternatives | Why does missing the first three Advent weeks feel like arriving late? Test calendar, community practice and one's own expectation before drawing a conclusion. | A credible way to join today, without prescribing a rule for every church. |
+| Two goods → actual cost | Telling a friend a hard truth matters; so does leaving the decision with that friend. Show the cost of silence *and* of pressing again. | One bounded action or a tension left honestly open. |
+| Biblical detail → corrected attention | Attend to what a passage actually narrates, allowing it to alter a first assumption; do not attach a verse as proof of a prepared thought. | Return to Christ or a consequential narrative detail without prescribing the reader's feeling. |
+| Pastoral address → truthful permission | Speak to someone whose life does not fit the assumed celebration; make the limit real before offering a way to enter or rest. | A short assurance that can stand without a second vignette or question. |
+
+A deliberate article bridge can use any suitable movement, or a direct question → precise promise → link. These are exploratory options, never a weekly quota or mechanical rotation.
+
+### Selection from actual history
+
+FB-A's chairs were different from the source article's opening, but its helper → fatigue → recognition movement largely repeated the article. FB-B changed who received good news yet arrived near the published 23 November post's joy-and-sorrow distinction. FB-C and TG Thursday varied the setting but shared John 1:14, absent feeling versus accomplished Incarnation, and the same referral. Different first paragraphs or characters therefore cannot establish a different reader gain.
+
+On triggers such as a recurring source, familiar insight, seasonal series or new grid, retrieve relevant GitHub copies independently. Compare **reader need → competing goods/question → turn in meaning → paragraph progression → ending → destination**, plus repeated direct address, parallel negations and question endings. Distinguish PUBLISHED from READY, SUPERSEDED, RESERVE and UNKNOWN. A familiar form may be apt; if its reader journey repeats without a reason, change function, choose another authorized source, postpone or leave the slot free. The newly prepared FB 14–20 grid offers a later test of two different movements, but its quality is not certified by this self-review.
+
+### Precise candidate addition to the §26 experimental Prompt
+
+Insert after **Discover before composing**:
+
+> **Choose a movement, not only a surface format.** Ask what changes between entry and ending: an event with consequences, dialogue that revises an assumption, inquiry through plausible alternatives, a contrast where both goods have a cost, a passage that redirects attention, or a pastoral address that gives a truthful permission. These are possibilities, not slots. Choose by reader function and source. If a changed setting still delivers the same insight in the same emotional order, search for another facet or let the post go. Allow enough development, then stop where its work is complete.
+
+Add to **Judge the actual draft**:
+
+> Read the current queue consecutively. Compare the route through paragraphs and emotional turns as well as subject, voice and ending. Does another post already perform this work? An intentional repeated form may remain when its function is distinct; different props alone do not excuse the same reader journey. Do not repair a thin post with a generic application paragraph.
+
+**Evidence limits:** the historical libraries support compositional variety, not these exact six movements or measurable audience benefit. No new role, review gate, mandatory question or scenario score follows.
+
+**Ownership returned to:** Publication Master / Owner for joint synthesis. No permanent adoption.
