@@ -56,6 +56,8 @@ Final Preparation
 
 Факты публикации маршрутизируются в Analytics, Strategy, Role Development или System Development. Publication Master не присваивает последующий анализ.
 
+Bounded H2 pilot: при системном вопросе о Strategy/Coach handoff или возврате verified Close проверить [Current H2 pilot](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md). Master проверяет доступность интерфейса и возвращает content ownership Strategist; не классифицирует корпус и не расширяет пилот.
+
 ## 4. Граница завершения
 
 Publication и Distribution имеют различимые состояния. Публикация может быть завершена, даже если Distribution ещё продолжается. Цикл Publication System выходит, когда факты проверены, состояния честно названы и evidence передано владельцу следующего анализа.
