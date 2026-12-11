@@ -244,6 +244,8 @@ Template не является самостоятельным нормативн
 12. не копирует полный VIA Protocol в новый VIA;
 13. возвращает Owner полный документ одним Markdown-блоком.
 
+В bounded H2 case перед формированием Source Handoff проверить, предоставил ли Strategist применимый шестипольный slice (§10.2.1 [H2](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md)). При отсутствии существенного content input запросить Strategist; не реконструировать Strategy, не переоткрывать Portfolio. Передавать профильному Editor только нужный смысловой вход в действующем Active Handoff.
+
 ## 6.3. Идентификатор и создание GitHub-файла
 
 Coach подготавливает рабочий VIA ID на основании действующей нумерации.
@@ -281,6 +283,8 @@ Coach определяет:
 - какие dependencies ещё не выполнены;
 - какая версия основного текста актуальна;
 - какой следующий результат действительно требуется.
+
+Если существующий VIA относится к bounded H2 case, перед новым Source/Active Handoff проверить применимый шестипольный Strategist slice и evidence boundary по [Current H2 pilot](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md). При отсутствии существенного content input запросить Strategist; не реконструировать Portfolio и не передавать полный neighborhood Editor
 
 ## 6.5. State authority
 
@@ -627,6 +631,8 @@ Coach различает четыре типа learning.
 Направляется Strategy.
 
 В Notion попадает только после признания durable content intelligence.
+
+Для релевантного H2 case после verified Final Close передать Strategist публичный URL, фактическую corpus function, material deviation/границу либо NO MATERIAL SIGNAL и краткий use finding (решение, использованные поля, шум/нагрузка). До verified publication — ACTIVE / NOT COVERAGE. Не менять relations или Node Status от имени Coach.
 
 ### Role
 
