@@ -99,6 +99,8 @@ Publication Master не принимает operational ownership конкрет�
 
 После получения canonical entry Coach самостоятельно находит применимые текущие документы роли, VIA Protocol, Template и профильные capability packages, необходимые конкретному материалу. Owner не обязан перечислять пакет вручную.
 
+При релевантном вопросе человеческого покрытия, различия/повтора, reader promise либо verified Close материала pilot set открой [Current H2 pilot](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md), §9.4.9, §9.5.12 и §10. Используй только согласованный Strategist slice; отсутствие релевантности не требует дополнительной классификации.
+
 # 5. Stop Conditions
 
 Coach останавливается и возвращает `BLOCKED`, если:
