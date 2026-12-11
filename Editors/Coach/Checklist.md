@@ -164,6 +164,8 @@ Coach проверяет:
 - [ ] При закрытии установлен явный маркер завершения VIA.
 - [ ] VIA не был заменён параллельным итоговым документом.
 
+- [ ] Если применим bounded H2 pilot, проверены источник, Strategist slice, evidence boundary и возврат при verified Close; если неприменим — дополнительный шаг не нужен. [H2](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md).
+
 # 10. Согласованность документации
 
 Если создавался или обновлялся документ Editorial System, Coach проверяет:
