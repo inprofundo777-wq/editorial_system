@@ -27,3 +27,12 @@ Publication Master separately accepted this role's independent fresh-context rec
 **Disposition:** `LOCAL DEVELOPMENT CANDIDATE / TEST IN REVISION`. In the bounded return, read the publication copy without its service description: is the reason for this entry and the distinction available to a reader? This is a question for judgment, not a required four-part structure or a forced lesson. Sunday also has a distinct cross-platform overlap already logged by Coach; it may be left blank.
 
 One concrete review warrants preserving the candidate here and testing whether local revision improves the copies. It is not sufficient by itself to change permanent Checklist/Prompt or to pronounce the installed role validated/failed. After Editor revision and Coach readback, decide whether the issue recurs on another real case; any permanent package change requires the existing Owner-gated development route and consistent role-file review. Keep publication and audience evidence separate.
+
+
+## Revised Owner evidence — material composition gap (13.12.2026)
+
+**Source:** [local revision and revised Owner verdict](../../Development/Experiments/Platform-Packages/Telegram/2026/TG-2026-12-14--12-20.md#owner-revised-verdict--material-composition-gap-13122026). The Editor strengthened the transitions of two copies and appropriately removed a duplicate Sunday post. Owner's second read found that the remaining friendship scene and seasonal prayer still lack a distinctive In Profundo spiritual/biblical center. This supersedes the earlier hypothesis that one more step of reader-facing explanation would suffice. All three original TG posts and the two local revisions remain unposted.
+
+**Disposition:** `MATERIAL REAL-WORK EVIDENCE / BOUNDED COMPOSITION RETEST`. The current package is returned for one new composition pass; preserve its strong brevity, source boundaries, cross-platform check and freedom to leave days empty. Test whether the Editor can choose a spiritual question and let it govern source, movement and whole-week arc without mechanical verse insertion or moralizing. Coach will read back actual new copies and route a material theological claim if one appears.
+
+This is evidence about prepared-copy quality, not reach, audience response or permanent role failure. One case plus its local revision is sufficiently specific for Development tracking and a targeted next test; it does not by itself authorize a permanent Checklist/Prompt change. Any later change follows Owner-gated development review across the installed package.
