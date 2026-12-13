@@ -1479,6 +1479,15 @@ Owner reviewed the three submitted [TG copies](../../Experiments/Platform-Packag
 
 **Next handoff:** Owner forwards one [TG package link](../../Experiments/Platform-Packages/Telegram/2026/TG-2026-12-14--12-20.md) to Telegram Editor. The active handoff in its Owner evidence section identifies three local tasks and the return location. After the Editor records full revised texts or drops Sunday, Coach reads back only the changed TG result, checks FB overlap and updates this grid. Master quality assessment under §30 follows the actual revised grid; no claim about audience or installation validation. Publication authority stays with Owner.
 
+
+### 30.5. Owner revised TG verdict — material composition gap (13.12.2026)
+
+Owner re-read the [local Telegram revision](../../Experiments/Platform-Packages/Telegram/2026/TG-2026-12-14--12-20.md#telegram-editor--локальный-ответ-на-owner-evidence-13122026). The Editor fulfilled the narrow return and removed Sunday overlap, but the two remaining posts still function mainly as general advice on friendship and limits. Prayer form alone does not provide a spiritual/biblical center. Owner disposition supersedes §30.4's expectation of `local revision sufficient`: `RETURN / MATERIAL COMPOSITION GAP`. No TG posts from this package have been published; no audience evidence is inferred.
+
+**Working-grid correction:** TG Wednesday 16.12 and Friday 18.12 are **RETURN / NOT READY / NOT PUBLISHED**, with their proposed times no longer active recommendations. TG Sunday remains empty; old Sunday copy is HOLD / NOT PUBLISHED. FB-14A and FB-14B remain individually READY and unaffected; their actual publication remains UNKNOWN. The next combined TG grid is not yet determined.
+
+**Next bounded route:** [Telegram package](../../Experiments/Platform-Packages/Telegram/2026/TG-2026-12-14--12-20.md#owner-revised-verdict--material-composition-gap-13122026) now contains one active composition assignment: choose a spiritual question for the week, replace/rethink the friendship object, root the prayer in Scripture and life before God, give the package at least one independent biblical/Christ-centered ground, keep brevity and free days, and avoid FB duplication. Editor may return fewer or differently timed posts. Coach reads back the new result, assigns specialist check only for an actual material claim, then updates this grid. Master assessment under §30 waits for the real submitted package. No permanent role change or automatic publication.
+
 ## 31. Facebook Editor — bounded compositional addendum to §26 (§28 assignment, 2026-12-09)
 
 **Status:** CONSULTATION COMPLETE. Experimental candidate only; permanent Prompt and production posts unchanged.
