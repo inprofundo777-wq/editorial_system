@@ -1439,6 +1439,37 @@ Applies to the 14–20 December test and the current holiday period only; not a 
 
 **Result:** Coach integration COMPLETE для четырёх совместимых объектов; воскресный TG объект RETURN FOR LOCAL DECISION. Ownership → Telegram Editor по одному объекту; затем Coach → Publication Master → Owner. Нет claims о фактической публикации.
 
+
+### 30.3. Owner return to TG/FB distribution — working grid 14–20.12 (13.12.2026)
+
+**Owner intent / scope:** с 14 декабря возобновить обычную дистрибуцию TG и FB. Две предыдущие непубликованные платформенные подборки оставить в текущем состоянии; отсутствие выхода не превращает READY в PUBLISHED и не переносит копии автоматически. Это рабочая сетка для уже подготовленной недели §30–30.2, а не новый Content Portfolio или повторный заказ полного пакета текстов. Ни один пост этим record не опубликован.
+
+**Canonical texts:** [FB 14–20](../../Experiments/Platform-Packages/Facebook/2026/FB-2026-11-23--12-20.md#результат-editor--1420-декабря) и [TG 14–20](../../Experiments/Platform-Packages/Telegram/2026/TG-2026-12-14--12-20.md#результат-editor--1420-декабря). Точные копии, source/function и локальные границы остаются там; это место хранит общую очередь, решения и только фактическое publication evidence.
+
+| Дата / время (Таллин) | Канал / объект | Решение к 13.12 | Фактический выход / evidence |
+|---|---|---|---|
+| Пн 14.12 | — | Свободный день; возвращение к операционному ритму без вымышленного поста | — |
+| Вт 15.12, 18:00 | FB-14A «Помолитесь. Пока без подробностей» | READY → Owner placement | UNKNOWN |
+| Ср 16.12, 19:00 | TG «В январе» | READY → Owner placement | UNKNOWN |
+| Пт 18.12, 19:00 | TG «Когда список длиннее сил» | READY → Owner placement | UNKNOWN |
+| Вс 20.12, 10:00 | FB-14B «Если пришёл только сегодня» | READY → Owner placement | UNKNOWN |
+| Вс 20.12, время не назначено | TG «Можно открыть Евангелие сегодня» | HOLD — смысловой дубль FB-14B; только локальный возврат TG Editor по §30.2 | НЕ ПУБЛИКОВАТЬ в этой общей сетке без нового решения |
+
+Даты и время — предложения, не scheduled status Blogger/Telegram/Facebook. Owner вправе оставить свободный день или отказаться от объекта; фиксировать только реальное решение и выход. VIA-033 опубликован и закрыт 13.12 с проверенной публичной страницей, но новый TG/FB объект по нему не заказан и в сетку не добавлен. VIA-028/029 и очередь VIA-030–032 этим решением не меняются.
+
+**Publication evidence — формат локальной записи при появлении факта:**
+
+| Объект | Owner decision / фактическая дата и время | Публичный permalink или платформенное подтверждение | Что проверено / расхождение | Итог |
+|---|---|---|---|---|
+| FB-14A | UNKNOWN | — | — | READY, не PUBLISHED |
+| TG «В январе» | UNKNOWN | — | — | READY, не PUBLISHED |
+| TG «Когда список длиннее сил» | UNKNOWN | — | — | READY, не PUBLISHED |
+| FB-14B | UNKNOWN | — | — | READY, не PUBLISHED |
+
+При подтверждении Owner или публичной проверке добавлять датированную запись с источником evidence; не переписывать исходные копии задним числом. Отдельно различать отправку текста на размещение, назначенное время, публикацию и проверенную публичную ссылку. Наблюдения о качестве текста не считать данными о реакции аудитории. Локальный реальный finding направлять соответствующему Editor; material cross-platform/system signal — Publication Master по действующему route.
+
+**Следующий bounded handoff:** Owner может начать с FB-14A во вторник по готовому тексту. По воскресному TG объекту передать [Telegram package](../../Experiments/Platform-Packages/Telegram/2026/TG-2026-12-14--12-20.md) Telegram Editor с адресным §30.2: самостоятельная новая функция или пустой слот, без изменения двух других TG копий. После локального ответа Coach сверяет только воскресенье, обновляет общую очередь и передаёт Master оба пакета и реальное evidence для предусмотренной §30 оценки. Publication authority и окончательное решение о каждой публикации — Owner. Ownership возвращён Owner для размещения и указанного handoff.
+
 ## 31. Facebook Editor — bounded compositional addendum to §26 (§28 assignment, 2026-12-09)
 
 **Status:** CONSULTATION COMPLETE. Experimental candidate only; permanent Prompt and production posts unchanged.
