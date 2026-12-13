@@ -1470,6 +1470,15 @@ Applies to the 14–20 December test and the current holiday period only; not a 
 
 **Следующий bounded handoff:** Owner может начать с FB-14A во вторник по готовому тексту. По воскресному TG объекту передать [Telegram package](../../Experiments/Platform-Packages/Telegram/2026/TG-2026-12-14--12-20.md) Telegram Editor с адресным §30.2: самостоятельная новая функция или пустой слот, без изменения двух других TG копий. После локального ответа Coach сверяет только воскресенье, обновляет общую очередь и передаёт Master оба пакета и реальное evidence для предусмотренной §30 оценки. Publication authority и окончательное решение о каждой публикации — Owner. Ownership возвращён Owner для размещения и указанного handoff.
 
+
+### 30.4. Owner quality evidence and grid correction — TG 14–20.12 (13.12.2026)
+
+Owner reviewed the three submitted [TG copies](../../Experiments/Platform-Packages/Telegram/2026/TG-2026-12-14--12-20.md#owner-evidence--смысловое-движение-копий-13122026) before publication and confirmed **none has been published**. The submitted copies remain historical evidence. Their form and source boundaries work, but the service descriptions carry more of the reader-facing distinction than the publication texts. This is local craft evidence, not audience performance or a permanent rule.
+
+**Correction to §30.3 working grid:** FB-14A (15.12) and FB-14B (20.12) remain READY with publication UNKNOWN. TG «В январе» (proposed 16.12) and «Когда список длиннее сил» (18.12) move from READY to **RETURN FOR LOCAL REVISION / NOT PUBLISHED**; proposed dates are conditional until Coach readback and Owner decision. TG Sunday remains **HOLD / RETURN FOR LOCAL DECISION** due to FB overlap and the Owner finding; an empty Sunday TG slot is valid. No replacement copies, timing or release are inferred.
+
+**Next handoff:** Owner forwards one [TG package link](../../Experiments/Platform-Packages/Telegram/2026/TG-2026-12-14--12-20.md) to Telegram Editor. The active handoff in its Owner evidence section identifies three local tasks and the return location. After the Editor records full revised texts or drops Sunday, Coach reads back only the changed TG result, checks FB overlap and updates this grid. Master quality assessment under §30 follows the actual revised grid; no claim about audience or installation validation. Publication authority stays with Owner.
+
 ## 31. Facebook Editor — bounded compositional addendum to §26 (§28 assignment, 2026-12-09)
 
 **Status:** CONSULTATION COMPLETE. Experimental candidate only; permanent Prompt and production posts unchanged.
