@@ -1552,3 +1552,27 @@ Trial matrix: Luke 22 biblical (TG detail vs FB confidence/Christ's prayer), ser
 Open debts: TG §28 genre/Scripture long-memory addendum unverified complete; Literary/Reader/Theology consultations §25/28 not confirmed as completed in this carrier; 12 permanent role documents and shared Coach handoff unchanged; Page/Group, Channel/Chat present-day state requires Owner verification; no general ecosystem redesign authorized. New source does not reactivate frozen packages. ED-L-001 remains open.
 
 **Next gate:** Owner reviews the joint proposal; if authorized, Master coordinates one narrowly defined, independent comparative test by FB/TG in their existing roles, collects bounded Reader/Literary/Theology where materially needed, and returns a concrete permanent-doc Change Set for separate Owner decision. Until then **EXPERIMENTAL / OWNER REVIEW**, no production, no calendar or package restart.
+
+
+## 34. Owner — маршрут ревизии и автономный блок A (14.12.2026)
+
+Owner разрешил Master самостоятельно вести историческое восстановление и аудит до блока B. Каждое сообщение Brainstorm начинается с актуальной карты маршрута. §33 сохраняется как исследовательский прототип; его next gate на независимый тест отложен до прохождения маршрута.
+
+| Этап | Блок | Состояние |
+|---|---|---|
+| 0. Остановка производства | — | COMPLETE |
+| 1. Историческое восстановление | A | IN PROGRESS |
+| 2. Аудит DNA, 12 файлов и shared interfaces | A | PARTIAL |
+| 3. Место платформ | B | WAITING OWNER DIALOGUE |
+| 4. Творческий процесс | B | WAITING OWNER DIALOGUE |
+| 5. Пересборка документации | C | NOT STARTED / OWNER GATE |
+| 6. Отдельные публикационные пробы | D | NOT STARTED |
+| Возврат к пакетам | E | ONLY AFTER QUALITY VALIDATION |
+
+### A1 — первый исторический checkpoint
+
+Git history обоих Prompt показывает создание пустых файлов 16.07.2026 (FB 489e4f2222bdbd0f8fcfb7520230e79de43915ab; TG 047be48c2b0c9db5066266e733af3df4b29ce819; patches содержат только пустую строку), затем первое содержательное оформление 07.12.2026 (FB 6ff88e3f5ffe0c86086a990e2dcbc1fcb902391c; TG 4ffd8b5416a97fc10af28efe91b17db154bf753a). Следовательно ранние chat instructions нельзя восстанавливать из этих двух файлов; отсутствие раннего текста в Git не означает отсутствия практики.
+
+По поиску истории разговоров (не полный архив): 24.06 Owner выделял самостоятельный TG rhythm и отдельное «Вечное Слово», а кандидат Telegram 1.0 описывал движение жизнь→Писание→осмысление→жизнь; 27.06 архитектура v2.0 выделяла отдельные платформенные роли; 12.08 Owner оставил TG/FB форматы вне VIA; 30.08 требовал, чтобы регулярное производство не зависело от Master; 24–26.10 PM-DEV-004 уже выявил повторяющийся ход и protective framing. Эти сведения — навигационные следы для дальнейшей проверки, не полные исходные промпты и не доказательство публикации или успешности. Не восстанавливать прежние квоты автоматически.
+
+Следующий шаг A: восстановить конкретные ранние chat instructions и пары исходный текст/Owner feedback/переработка, затем пофайловая сверка 12 документов и интерфейсов. До B не запускать независимые испытания, не менять permanent role files и не открывать frozen packages. Master возвращает Owner единый результат A и адресные вопросы B.
