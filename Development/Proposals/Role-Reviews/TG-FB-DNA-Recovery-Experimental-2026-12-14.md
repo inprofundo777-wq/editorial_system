@@ -284,3 +284,18 @@ DIST-001/002 подтвердили способность производит�
 - Только после её evidence возвращается отдельное Owner decision: ACCEPT / REVISE / KEEP EXPERIMENT / STOP и точечный change set по каждому из 12 файлов и shared handoff, с последующим recovery и live product check.
 
 **Publication Master work:** EXPERIMENTAL SYNTHESIS COMPLETE / independent testing NOT STARTED; no production activated; authority returned to Owner for candidate review and targeted independent validation permission.
+
+## 9. Строгое состояние незавершённых дел
+
+| Дело | Evidence / фактическая стадия | Следующий адресат |
+|---|---|---|
+| Facebook quality-first consultation | §26 COMPLETE; композиционное дополнение §31 COMPLETE, без принятия permanent | Master использовал как input, остаётся проверка на реальной независимой пробе |
+| Telegram quality-first consultation | §27 COMPLETE; материал §§28 о жанровом репертуаре и долгой памяти Scripture **не получил отдельного датированного полного addendum** в общем carrier | TG Editor — адресное дополнение при отдельном тесте |
+| Literary / Reader / Theology консультации §25 и §28 | В текущем общем Brainstorm нет отдельных оформленных ответов этим заданиям на дату проверки; **NOT VERIFIED COMPLETE**, а не «заведомо отсутствуют вне документа» | Master проверяет возможные внешние результаты, при отсутствии — адресно активирует только необходимые |
+| Owner material criticism §30.5 / reset §32 | Зафиксированы; текущие пакеты FROZEN, прежний production test TERMINATED WITHOUT QUALITY PASS | Не возвращать на локальную косметическую Revision |
+| Испытание двух новых Prompt | Только ручная симуляция Master в §6–7; новые роли не запускались в fresh context | После review Owner — ограниченный независимый тест с сопоставлением старого/new |
+| Межплатформенное содержательное устройство | Есть историческая модель PDF и предложенная здесь гипотеза; **не approved architecture** | Owner, Strategist/Coach по своей части, затем Master integration |
+| Permanent docs: FB 6 + TG 6 + Coach interfaces | Не редактировались, согласованный change set отсутствует | Отдельный Owner gate после доказательной проверки |
+| Reach / аудитория | DIST не подтвердили acquisition; ни этот анализ, ни trial не являются audience evidence | Отдельное позднейшее исследование, вне этого задания |
+
+**Существенная неопределённость Owner intent, не blocker текущего synthesis:** где сейчас действительно существуют и живут FB Group и TG Chat как рабочие каналы, и какая доля личного авторского диалога нужна для рождения content insight, прежде чем Editor получает autonomous scope? Ранняя PDF модель описывает оба, но это не доказательство нынешней активности. Не придумывать фактов; в эксперименте Page/Channel работают и без ответа.
