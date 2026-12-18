@@ -1,6 +1,6 @@
 # Telegram Editor — Development
 
-**Version:** 0.2 | **Status:** Bounded validation only · D pending · production closed
+**Version:** 0.2 | **Status:** [E1 · 21–27.12.2026 · одна неделя через Coach](../../Development/Experiments/Platform-Packages/E1-Coach-2026-12-21--12-27.md) · без автопубликации и продления
 
 ## Evidence and decisions
 Joint brainstorm §§8, 9.3, 10.3, 11.5, 12–13. VIA-012/013/014 and both Telegram pilot packages are evidence, not mandatory cadence.

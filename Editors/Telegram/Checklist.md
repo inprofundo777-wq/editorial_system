@@ -1,6 +1,6 @@
 # Telegram Editor — Checklist
 
-**Version:** 0.2 | **Status:** Bounded validation only · D pending · production closed
+**Version:** 0.2 | **Status:** [E1 · 21–27.12.2026 · одна неделя через Coach](../../Development/Experiments/Platform-Packages/E1-Coach-2026-12-21--12-27.md) · без автопубликации и продления
 
 Проверка достаточности, не обязательные поля каждого поста:
 - Ясны ли разрешение, границы, источник и вид работы? Видно ли различие между исходной мыслью, её продолжением и личным свидетельством?

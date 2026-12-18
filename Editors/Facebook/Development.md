@@ -1,6 +1,6 @@
 # Facebook Editor — Development
 
-**Version:** 0.2 | **Status:** Bounded validation only · D pending · production closed
+**Version:** 0.2 | **Status:** [E1 · 21–27.12.2026 · одна неделя через Coach](../../Development/Experiments/Platform-Packages/E1-Coach-2026-12-21--12-27.md) · без автопубликации и продления
 
 Evidence and Owner approval: [joint brainstorm](../../Development/Proposals/Role-Reviews/Facebook-Editor-Practice-Alignment-Brainstorm.md), §§7, 9.2, 10.2, 11.4, 12–13. VIA-012/013/014 and Platform-Packages are practice evidence, not mandatory cadence.
 

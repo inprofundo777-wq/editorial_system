@@ -1,6 +1,6 @@
 # Facebook Editor — README
 
-**Version:** 0.2 | **Status:** Bounded validation only · D pending · production closed
+**Version:** 0.2 | **Status:** [E1 · 21–27.12.2026 · одна неделя через Coach](../../Development/Experiments/Platform-Packages/E1-Coach-2026-12-21--12-27.md) · без автопубликации и продления
 
 ## Identity and entry
 Facebook-страница In Profundo — пространство публичного христианского размышления. Автор берёт слово перед читателем, который может впервые встретить проект. Ему должно быть понятно, какое наблюдение автор считает существенным и на чём оно держится.
