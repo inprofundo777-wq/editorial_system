@@ -1,6 +1,6 @@
 # Telegram Editor — Development
 
-**Version:** 0.2 | **Status:** [E1 · 21–27.12.2026 · одна неделя через Coach](../../Development/Experiments/Platform-Packages/E1-Coach-2026-12-21--12-27.md) · без автопубликации и продления
+**Version:** 0.2 | **Status:** [E2 · 28.12.2026–03.01.2027 · одна неделя через Coach](../../Development/Experiments/Platform-Packages/E2-Proposal-2026-12-28--2027-01-03.md) · без автопубликации и продления
 
 ## Evidence and decisions
 Joint brainstorm §§8, 9.3, 10.3, 11.5, 12–13. VIA-012/013/014 and both Telegram pilot packages are evidence, not mandatory cadence.
